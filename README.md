@@ -16,7 +16,7 @@ outputs/            ảnh đã tạo
 refs/<nhân vật>/    ảnh tham chiếu để giữ nhân vật đồng nhất
 log/generations.jsonl  nhật ký: ảnh nào, từ công thức nào, mô hình nào, nhận xét
 tests/expected/     prompt đã kiểm chứng; dùng để chắc chắn sửa khối không làm hỏng chúng
-scripts/build.py    ráp prompt     scripts/test.py   kiểm tra
+scripts/build.ts    ráp prompt     scripts/test.ts   kiểm tra (TypeScript, chạy thẳng bằng Node 22.18+)
 ```
 
 ## Khối (block)
@@ -50,22 +50,27 @@ Ghi chú (`notes`) là phần đáng giá nhất: mỗi lần phát hiện một
 
 ## Lệnh
 
+Cần Node 22.18 trở lên (chạy file `.ts` trực tiếp, không cần cài gì thêm).
+
 ```bash
-python3 scripts/build.py recipes/angel-foot-on-satan.json                       # ráp và in prompt
-python3 scripts/build.py recipes/angel-foot-on-satan.json --set angel_side=right
-python3 scripts/build.py --list            # xem toàn bộ khối và ghi chú
-python3 scripts/build.py --list hair       # lọc theo từ khoá
-python3 scripts/test.py                    # kiểm tra các prompt đã kiểm chứng vẫn giữ nguyên
+npm run build -- recipes/angel-foot-on-satan.json                       # ráp và in prompt
+npm run build -- recipes/angel-foot-on-satan.json --set angel_side=right
+npm run list                    # xem toàn bộ khối và ghi chú
+npm run list -- hair            # lọc theo từ khoá
+npm test                        # kiểm tra các prompt đã kiểm chứng vẫn giữ nguyên
 ```
+
+Có thể gọi thẳng: `node scripts/build.ts ...`, `node scripts/test.ts`.
+Muốn kiểm tra kiểu: `npm i -D typescript @types/node` rồi `npx tsc` (đã có `tsconfig.json`).
 
 ## Dùng với từng công cụ
 
 - **Claude (claude.ai, Claude Desktop):** nói "dùng thư viện img-gen, công thức X, đổi khối Y". Claude đọc khối, ráp prompt, tạo ảnh qua Figma, kiểm tra và ghi nhật ký.
 - **Claude Code:** mở thư mục này; skill `.claude/skills/img-gen` hướng dẫn quy trình.
-- **Gemini (Nano Banana) / Google Flow:** chạy `build.py`, dán nội dung `prompts/<tên>.txt`. Gemini còn nhận bản `.json`. Đính kèm ảnh trong `refs/` để giữ khuôn mặt nhân vật đồng nhất.
+- **Gemini (Nano Banana) / Google Flow:** chạy `npm run build -- recipes/<tên>.json`, dán nội dung `prompts/<tên>.txt`. Gemini còn nhận bản `.json`. Đính kèm ảnh trong `refs/` để giữ khuôn mặt nhân vật đồng nhất.
 
 ## Quy ước
 
 - Không sửa trực tiếp prompt đã ráp. Sửa khối, hoặc tạo khối mới nếu thay đổi chỉ dùng cho một cảnh.
-- Sau khi sửa khối, chạy `scripts/test.py`. Nếu một prompt đã kiểm chứng thay đổi, hoặc tạo khối riêng, hoặc cập nhật file trong `tests/expected/` có chủ đích.
+- Sau khi sửa khối, chạy `npm test`. Nếu một prompt đã kiểm chứng thay đổi, hoặc tạo khối riêng, hoặc cập nhật file trong `tests/expected/` có chủ đích.
 - Ảnh đẹp: lưu vào `outputs/`, thêm một dòng vào `log/generations.jsonl`. Khi một công thức cho ảnh đạt, lưu prompt đã ráp vào `tests/expected/`.

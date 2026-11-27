@@ -1,0 +1,13 @@
+{
+  "name": "gen-img",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Thư viện prompt tạo ảnh dạng khối: khối + công thức → prompt",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "list": "node scripts/build.ts --list",
+    "test": "node scripts/test.ts"
+  }
+}
