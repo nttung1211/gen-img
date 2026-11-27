@@ -1,0 +1,28 @@
+{
+  "id": "angel-walks-hell-worship",
+  "title": "Nữ hoàng Thiên đàng bước qua địa ngục, quỷ quỳ rạp hai bên đường",
+  "status": "CHƯA THỬ: ráp lại từ các khối chung. Prompt gốc đã kiểm chứng nằm ở prompts/archive/angel-walks-hell-worship_v5.txt",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "2048x1152",
+    "aspect": "16:9"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror",
+    "camera/path-toward-her",
+    "stories/worship-walk",
+    "characters/queen-of-heaven/wings-classic-huge",
+    "scenes/hell-blood",
+    "crowds/demons-lining-path",
+    "poses/angel-walking",
+    "characters/queen-of-heaven/halo",
+    "characters/queen-of-heaven/hair-side-braids",
+    "characters/queen-of-heaven/identity",
+    "weapons/glow-subtle",
+    "outfits/white-silk-gold-harness",
+    "rules/anatomy-angel",
+    "palettes/hell-vs-white-gold"
+  ]
+}

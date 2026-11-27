@@ -1,0 +1,34 @@
+{
+  "id": "angel-foot-on-satan",
+  "title": "Nữ hoàng Thiên đàng đặt chân lên đầu Satan đang quỳ, quỷ quỳ lạy xung quanh",
+  "status": "đã kiểm chứng với angel_side=left (outputs/angel-foot-on-satan_left_v1.png, _left_v2.png)",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "2048x1152",
+    "aspect": "16:9",
+    "note": "Figma trả về 1536x864"
+  },
+  "vars": { "angel_side": "left" },
+  "blocks": [
+    "style/photoreal-dark-horror",
+    "camera/wide-low-side-profile-satan",
+    "compositions/angel-and-satan.{{angel_side}}",
+    "stories/satan-submits",
+    "poses/satan-kneeling-bow",
+    "characters/satan/identity",
+    "poses/angel-foot-on-head.{{angel_side}}",
+    "weapons/sword-shield-two-hands.{{angel_side}}",
+    "weapons/shield-arm-relaxed.{{angel_side}}",
+    "characters/queen-of-heaven/halo",
+    "characters/queen-of-heaven/hair-side-braids",
+    "characters/queen-of-heaven/wings-classic-huge",
+    "characters/queen-of-heaven/identity",
+    "weapons/glow-subtle",
+    "outfits/white-silk-gold-harness",
+    "scenes/hell-blood",
+    "crowds/demons-varied-kneeling",
+    "rules/anatomy-angel-satan",
+    "palettes/hell-vs-white-gold"
+  ]
+}
