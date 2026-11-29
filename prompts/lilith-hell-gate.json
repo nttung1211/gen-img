@@ -1,0 +1,25 @@
+{
+  "recipe": "lilith-hell-gate",
+  "vars": {},
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "2048x1152",
+    "aspect": "16:9"
+  },
+  "prompt": {
+    "STYLE": "Ultra-sharp, highly detailed photorealistic cinematic wide shot, crisp focus, dark horror fantasy film still, realistic practical lighting.",
+    "CAMERA": "Camera pulled back, low angle, FULL BODY visible from the tips of her horns down to her feet on the ground, centered, the figure filling about 75 percent of the frame height with clear space above the horns and below the feet, the full spread of her wings inside the frame.",
+    "STORY": "STORY: LILITH, the Mother of Demons and dark Queen of Hell, makes her first appearance, stepping out through the open gates of Hell. She is the ONLY figure in the image: no other characters, no angel, no other demons.",
+    "REFERENCE": "CHARACTER DESIGN REFERENCE: Lilith as she appears in Blizzard's Diablo IV (the Daughter of Hatred), faithful to that design: same face, horns, wings, pale skin and long dark hair, but dressed in the outfit described below.",
+    "LILITH POSE": "LILITH'S POSE: walking slowly out of the gateway toward the camera, one bare foot stepping forward onto the blood-slick ground, the other behind her, hips and shoulders turned slightly, head tilted a little, gazing straight into the camera with serene, cold calm. One arm hangs relaxed at her side, the other is lifted slightly with long fingers open, as if beckoning. Wings fully spread behind her.",
+    "LILITH": "LILITH: tall, statuesque and slender yet strong, long elegant limbs, a clearly MATURE woman who looks about 40, ancient and timeless, with a mature, defined face, subtle fine lines at the eyes and mouth, slightly hollow cheeks, and a calm, almost maternal, sorrowful and quietly menacing expression, lips closed, NOT smirking or grinning. Cold porcelain-pale, almost bloodless grey-white skin that stays pale even in the red light, faint dark veins. Dark eyes, refined classical features, high cheekbones. Long slender fingers with dark nails. Streaks of fresh blood run down her arms and legs and drip from her fingertips.",
+    "HORNS": "HORNS: two long dark horns growing from the top of her forehead, rising and sweeping straight BACKWARD in a long smooth arc past the back of her head, tapering to sharp points, finely ridged, black fading to bone-grey at the tips. NOT ram horns, NOT curled or spiral.",
+    "HAIR": "HAIR: very long straight jet-black hair falling past her waist, parted in the middle, a few strands drifting across her shoulders in the hot wind.",
+    "WINGS": "WINGS (HUGE): enormous dark wings spread wide behind her, wingspan about three times her height, tattered and ragged, made of very long blade-like black feathers with deep blood-red undersides, wet with blood, blood dripping from the feather tips, lit red from behind by the gate.",
+    "OUTFIT": "OUTFIT (one consistent material): fine, lightweight MATTE JET-BLACK silk. The chest top is a soft wrap of that same light silk with a thin matching silk lining underneath, wrapped across the chest in neat overlapping folds, smooth with no body details showing through. Bare midriff. A long black silk skirt with a high side slit, its torn hem and long thin silk panels drifting in the hot wind, bare feet. Over it a fitted HARNESS of narrow blackened-iron straps with small iron rings and tiny thorn-like spikes crossing her shoulders, chest wrap and waist, a black iron belt, a thin iron garter around one thigh, and black iron arm cuffs.",
+    "SCENE": "THE GATES OF HELL behind her: a colossal carved black stone gateway shaped like a giant demonic skull, its massive rusted iron doors thrown wide open. Blinding blood-red light and thick sulfur smoke pour out of the opening around her silhouette, embers and ash swirling in the air, rusted chains hanging from the arch, cracked black basalt ground with glowing fissures and a thin film of dark blood reflecting the red light. No gore.",
+    "RULES": "ANATOMY: realistic human proportions, tall, about 8 heads tall, both arms the same size, exactly two arms and two hands with five fingers each, exactly two horns and two wings.",
+    "PALETTE": "Palette: near-black, charcoal, deep blood red and molten orange backlight, her cold porcelain-pale skin as the brightest tone, glints of black iron."
+  }
+}

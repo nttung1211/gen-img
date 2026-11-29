@@ -1,0 +1,28 @@
+{
+  "id": "lilith-hell-gate-d4head",
+  "title": "Lilith ở cổng địa ngục, toàn thân như lilith-hell-gate v3, đầu theo ảnh tham chiếu Diablo IV",
+  "status": "ĐÃ CHỐT: prompt hiện tại (wings-bat-diablo v6, màng 3/4) lưu ở tests/expected/lilith-hell-gate-d4head.txt. Ảnh mẫu: refs/lilith/full-body-hell-gate_v19.png (v19 tạo bằng bản màng 2/3, khác prompt chốt đúng 2 cụm về màng cánh)",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "2048x1152",
+    "aspect": "16:9"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-wide",
+    "camera/full-body-low-centered",
+    "stories/lilith-emerges",
+    "characters/lilith/reference-diablo-head",
+    "poses/lilith-stepping-out",
+    "characters/lilith/body",
+    "characters/lilith/head-horn-crown",
+    "characters/lilith/wings-bat-diablo",
+    "characters/lilith/collar-gorget",
+    "characters/lilith/chest-sigil",
+    "outfits/lilith-regal-gown",
+    "scenes/hell-gate-close",
+    "rules/anatomy-lilith-crown",
+    "palettes/hell-crimson-black-corpse"
+  ]
+}

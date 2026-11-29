@@ -1,7 +1,7 @@
 {
   "id": "angel-foot-on-satan",
   "title": "Nữ hoàng Thiên đàng đặt chân lên đầu Satan đang quỳ, quỷ quỳ lạy xung quanh",
-  "status": "đã kiểm chứng với angel_side=left (outputs/angel-foot-on-satan_left_v1.png, _left_v2.png)",
+  "status": "đã kiểm chứng với angel_side=left (outputs/angel-foot-on-satan_left_v1.png; _left_v2.png đã xoá)",
   "settings": {
     "tool": "Figma generate_image",
     "model": "gpt-image-2.5-sunburst",
