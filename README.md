@@ -25,7 +25,7 @@ scripts/build.ts    ráp prompt     scripts/test.ts   kiểm tra (TypeScript, ch
 ---
 section: OUTFIT          # tên phần (dùng cho bản JSON)
 version: 5
-join: space              # tuỳ chọn: nối liền vào đoạn trước thay vì xuống dòng
+join: space              # tuỳ chọn: nối liền vào đoạn trước (cùng dòng); "line": xuống một dòng, không cách đoạn
 notes:
 - Kinh nghiệm: điều gì làm hỏng ảnh, điều gì phải ghi rõ.
 ---
@@ -62,6 +62,15 @@ npm test                        # kiểm tra các prompt đã kiểm chứng v�
 
 Có thể gọi thẳng: `node scripts/build.ts ...`, `node scripts/test.ts`.
 Muốn kiểm tra kiểu: `npm i -D typescript @types/node` rồi `npx tsc` (đã có `tsconfig.json`).
+
+## Kinh nghiệm viết prompt (rút ra từ các lần tạo ảnh)
+
+- **Bên trái/phải:** luôn ghi cả bên của nhân vật lẫn bên của tấm hình, ví dụ "her RIGHT leg… her right hip is on the LEFT side of the image". Nhân vật nhìn vào máy thì bên phải của nhân vật là bên trái của ảnh.
+- **Góc máy nghiêng:** đừng chỉ tả vị trí máy ("camera to her left") hay to/nhỏ. Tả bằng che khuất, tức thấy phía nào nhiều hơn và vật nào che vật nào, ví dụ "we see more of her LEFT side… her RIGHT armrest is partly hidden behind her body". Cách này đúng 4/4 lần ở cảnh `lilith-throne`, các cách khác sai 3/3.
+- **Mỗi chi tiết hình học chỉ tả ở một khối.** Hai khối cùng tả vị trí một bàn chân theo hai cách sẽ kéo ngược nhau (chân bị lật, chân treo thấp hơn chân trụ).
+- **Con số và mốc cụ thể ăn hơn tính từ:** "85% bề ngang ảnh", "quá rốn hai đốt ngón tay", "rộng bằng cẳng tay" thay cho "huge", "slightly", "large".
+- **Tả tích cực thứ phải thấy** thay vì chỉ cấm ("bare skin between crown and collar" tốt hơn "no hair").
+- **Thử từng thay đổi một** khi cần biết cái gì có tác dụng; thử nhiều ảnh cùng prompt để biết chi tiết nào ổn định.
 
 ## Dùng với từng công cụ
 

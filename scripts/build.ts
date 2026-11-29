@@ -119,6 +119,7 @@ export function build(recipe: Recipe, vars: Vars): { text: string; sections: Rec
   parts.forEach((p, i) => {
     if (i === 0) text = p.text;
     else if (p.join === "space") text += " " + p.text;
+    else if (p.join === "line") text += "\n" + p.text;
     else text += "\n\n" + p.text;
   });
 

@@ -1,6 +1,6 @@
 ---
 section: OUTFIT
-version: 8
+version: 9
 notes:
 - Thiết kế lại theo ảnh concept Diablo IV người dùng gửi: áo choàng dài uy quyền, giáp vai đầu lâu có sừng, cổ khoét chữ V viền răng cưa, áo nịt vảy kim loại, dải vải trước có chữ cổ. Người dùng yêu cầu: khoét ngực sâu tới rốn, váy chỉ hở MỘT bên hông và chân.
 - Phần che ngực vẫn theo kinh nghiệm của các khối outfit cũ: ghi rõ hai vạt áo che kín, cố định, "no body details showing through".
@@ -25,9 +25,9 @@ notes:
 - Thêm v21, v22: một đường xẻ mở đúng cả hai lần; tổng 7/8.
 - Thêm v23, v24: một đường xẻ mở đúng cả hai lần; tổng 9/10.
 - Thêm v25, v26: v26 đúng; v25 đường xẻ bên kia cũng mở rộng, lộ phần lớn chân sau. Tổng 10/12.
+- v9: tách đoạn SKIRT ra khối riêng (outfits/lilith-skirt-slit-walking, -seated) vì váy phụ thuộc dáng (đi / ngồi). Khối váy dùng "join: line" nên prompt đã chốt giữ nguyên từng chữ.
 ---
 OUTFIT (regal, imposing, a dark queen's ceremonial gown): a floor-length gown of heavy matte black silk-velvet with deep dark-crimson shadows in its folds.
 NECKLINE (very important): ONE single continuous deep V-shaped opening from the base of her neck down to end JUST past her NAVEL, no strap or closure anywhere along it. It is a clear V, NOT a U: widest across the upper chest, then its two sides run down in long, nearly straight lines that steadily converge over her stomach into a NARROW tip, the very tip only slightly softened, ending about two finger-widths below the navel, NOT lower. Through it her sternum, the center of her chest and the center of her stomach with the navel are bare. The ENTIRE edge of the opening is cut into very LARGE, ELEGANT ornamental motifs: graceful flowing baroque scrollwork, curling acanthus-like leaves and soft flame-like curves arranged like gothic cathedral tracery, symmetrical on both sides. The motifs are BIG relative to her body: each scroll is about as wide as her forearm is long, and the scrollwork spreads OUTWARD from the edge across the bodice for about a third of the width of her torso on each side, so the ornament is clearly readable even from a distance. Outlined with thin tarnished-gold piping. Refined and beautiful, NOT thorns, NOT spikes, NOT jagged. The two sides of the bodice cover each breast completely and stay firmly in place, structured and smooth, not clinging, with no body details showing through.
 BODICE: the sides of the bodice form a fitted corset of overlapping black metal scales edged in tarnished antique gold that wraps around her ribs and waist, its ornamental inner edges following the V.
 SHOULDERS AND SLEEVES: sculpted black-and-tarnished-gold pauldrons shaped like stylized demon skulls, each with a curved horn spike rising upward beside her neck; long, wide, heavy sleeves of the same dark fabric falling from the shoulders and ending in ragged, torn points below her wrists, her hands free.
-SKIRT (very important): a long, full, SYMMETRICAL skirt with ONE simple narrow SLIT on EACH side, a single clean cut line (not a cutout, no fabric removed) running from the hip bone down to the floor. Standing still, both slits would hang closed. Because she is stepping forward, the slit on the side of her forward leg PARTS naturally from the stride, revealing that leg from the hip bone down, while the slit on the other side stays almost closed, showing only a thin line of skin. A long narrow front panel embroidered with faint pale runic glyphs; the front stays closed and covers her completely in front. A narrow black-and-gold belt sits low on her hips. Bare feet.
