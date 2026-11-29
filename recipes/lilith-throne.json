@@ -1,7 +1,7 @@
 {
   "id": "lilith-throne",
   "title": "Lilith ngồi vắt chân trên ngai vàng Địa ngục, không cánh, máy quay thấp từ phía chân",
-  "status": "ĐÃ CHỐT: camera v7 + pose v6, đúng 3/3 (v8-onlyB, v9, v10). Prompt kiểm chứng: tests/expected/lilith-throne.txt. Ảnh mẫu: refs/lilith/throne-legs-crossed_v10.png",
+  "status": "ĐÃ CHỐT: camera v7 + pose v6, đúng 3/3 (v8-onlyB, v9, v10). Prompt kiểm chứng: tests/expected/lilith-throne.txt. Ảnh mẫu: refs/lilith/throne-legs-crossed_v10.png | CẬP NHẬT có chủ đích: scenes/hell-throne v2 (mặt ghế nệm nhung, \"never on the steps\"), camera v8, váy ngồi v2 (bớt chữ \"steps\"), người dùng chọn sửa khối dùng chung; tests/expected cập nhật theo. CHƯA có ảnh kiểm chứng sau thay đổi này (3 lần gọi đều lỗi).",
   "settings": {
     "tool": "Figma generate_image",
     "model": "gpt-image-2.5-sunburst",

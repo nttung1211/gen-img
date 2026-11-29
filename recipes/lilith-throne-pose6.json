@@ -1,0 +1,29 @@
+{
+  "id": "lilith-throne-pose6",
+  "title": "Lilith trên ngai vàng, dáng theo reference/pose-6.jpg (co hai gối, hai bàn chân trước máy, trang sức chân)",
+  "status": "ĐÃ CHỐT: ổn định 3/3 (v10-v12). Prompt kiểm chứng: tests/expected/lilith-throne-pose6.txt. Ảnh mẫu: refs/lilith/throne-knees-up_v11.png",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-wide",
+    "camera/floor-below-feet-frontal",
+    "stories/lilith-enthroned",
+    "characters/lilith/reference-diablo-head",
+    "poses/lilith-throne-knees-up",
+    "characters/lilith/body",
+    "characters/lilith/head-horn-crown",
+    "characters/lilith/collar-gorget",
+    "characters/lilith/chest-sigil",
+    "outfits/lilith-regal-gown",
+    "outfits/lilith-skirt-slit-knees-up",
+    "jewelry/lilith-anklet-foot-chain",
+    "scenes/hell-throne",
+    "rules/anatomy-lilith-nowings",
+    "palettes/hell-crimson-black-corpse"
+  ]
+}

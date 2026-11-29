@@ -1,0 +1,28 @@
+{
+  "id": "lilith-throne-pose1",
+  "title": "Lilith trên ngai vàng, dáng theo reference/pose-1.jpg (lòng bàn chân hướng vào máy)",
+  "status": "v2 (outputs/lilith-throne-pose1_v2.png): ngồi đúng trong ngai sau khi tả mặt ghế; chưa chốt",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-wide",
+    "camera/floor-front-feet-closeup",
+    "stories/lilith-enthroned",
+    "characters/lilith/reference-diablo-head",
+    "poses/lilith-throne-sole-forward",
+    "characters/lilith/body",
+    "characters/lilith/head-horn-crown",
+    "characters/lilith/collar-gorget",
+    "characters/lilith/chest-sigil",
+    "outfits/lilith-regal-gown",
+    "outfits/lilith-skirt-slit-seated",
+    "scenes/hell-throne",
+    "rules/anatomy-lilith-nowings",
+    "palettes/hell-crimson-black-corpse"
+  ]
+}

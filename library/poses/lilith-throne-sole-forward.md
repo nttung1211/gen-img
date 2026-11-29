@@ -1,0 +1,11 @@
+---
+section: LILITH POSE
+version: 2
+notes:
+- Dáng lấy từ ảnh mẫu reference/pose-1.jpg (thư mục reference/ không commit): ngồi mép ghế, hai tay chống xuống mặt ghế, vắt chân PHẢI lên gối trái, lòng bàn chân phải hướng thẳng vào máy, chân trái duỗi về trước, bàn chân đặt ở góc dưới bên trái ảnh. Chỉ lấy dáng, KHÔNG lấy nhân vật hay nét mặt của ảnh mẫu.
+- Toàn bộ hình học chân chỉ nằm ở khối này (bài học từ lilith-throne-legs-crossed); camera đi kèm không tả vị trí bàn chân.
+- Đã thử 1 lần (lilith-throne-pose1_v1): đúng dáng ảnh mẫu: chân PHẢI vắt trên, lòng bàn chân phải hướng thẳng vào máy, ngón chĩa lên, cao hơn chân trái; chân trái duỗi trước, bàn chân góc dưới bên trái; hai tay chống mặt ghế. Bàn chân phải 5 ngón, móng sẫm, hơi to và dày do phối cảnh.
+- v2: v1 ra ngồi trên bậc thang, tay chống lên bậc (tay không có điểm neo vào ngai). Neo hông vào mặt ghế giữa hai tay vịn đầu lâu (tay vịn cao ngang eo), tay đặt trên nệm nhung ngay trong tay vịn.
+- Đã thử v2 (lilith-throne-pose1_v2): ngồi TRONG ngai giữa hai tay vịn đầu lâu, tay đặt trên nệm nhung đỏ, bậc thang bên dưới. Dáng vẫn đúng (chân phải vắt, lòng bàn chân hướng vào máy, chân trái ở góc dưới bên trái).
+---
+LILITH'S POSE: seated IN the throne on its velvet seat, near its front edge, leaning back slightly; her hips sit deep in the throne seat between the two skull armrests, which rise beside her waist. Both arms go straight down at her sides and her hands rest flat on the velvet seat cushion just inside the armrests, beside her hips, long clawed fingers spread. Her RIGHT leg is crossed over her LEFT knee: her right thigh starts at her right hip (on the LEFT side of the image) and rises over her left knee, so her right knee is the highest point of her legs, near the center of the image. Her right shin angles down and forward toward the camera, and her bare RIGHT foot is lifted toward the camera with its SOLE facing straight at the camera, toes pointing up, in the RIGHT part of the image, raised off the ground and clearly HIGHER than her left foot. Her LEFT leg reaches forward and down, its bare left foot resting on the top step just below the throne seat, in the lower LEFT part of the image, close to the camera, toes pointing toward the camera. Head slightly tilted, she looks DOWN at the camera.
