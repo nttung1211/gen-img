@@ -11,7 +11,7 @@ library/            các khối, mỗi khối một file .md
   weapons/  outfits/  scenes/  crowds/  rules/  palettes/
 recipes/            công thức: danh sách khối + biến + thiết lập mô hình
 prompts/            bản ráp tạm do `npm run build` ghi ra (.txt để dán, .json dạng có cấu trúc); không commit, xoá thoải mái
-outputs/            ảnh giữ lại; mỗi ảnh có file .txt cùng tên chứa đúng prompt đã tạo ra nó
+outputs/            ảnh giữ lại (ảnh không lưu trong git, chỉ nằm trên máy); mỗi ảnh có file .txt cùng tên chứa đúng prompt đã tạo ra nó (file .txt có trong git)
 log/generations.jsonl  nhật ký: ảnh nào, từ công thức nào, mô hình nào, nhận xét
 tests/expected/     prompt đã kiểm chứng; dùng để chắc chắn sửa khối không làm hỏng chúng
 scripts/build.ts    ráp prompt     scripts/test.ts   kiểm tra (TypeScript, chạy thẳng bằng Node 22.18+)

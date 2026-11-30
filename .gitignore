@@ -2,3 +2,10 @@ node_modules/
 .DS_Store
 reference/
 prompts/
+
+# Ảnh không lưu trong git (giữ trên máy, tham chiếu bằng đường dẫn)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
