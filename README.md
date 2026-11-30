@@ -71,6 +71,8 @@ Muốn kiểm tra kiểu: `npm i -D typescript @types/node` rồi `npx tsc` (đ�
 - **Con số và mốc cụ thể ăn hơn tính từ:** "85% bề ngang ảnh", "quá rốn hai đốt ngón tay", "rộng bằng cẳng tay" thay cho "huge", "slightly", "large".
 - **Tả tích cực thứ phải thấy** thay vì chỉ cấm ("bare skin between crown and collar" tốt hơn "no hair").
 - **Thử từng thay đổi một** khi cần biết cái gì có tác dụng; thử nhiều ảnh cùng prompt để biết chi tiết nào ổn định.
+- **Ràng buộc dễ đánh đổi nhau thì viết chung một câu** (ví dụ "knees stay pressed together while…"); tách hai câu thì mô hình hay bỏ một.
+- **Lỗi "Image generation failed" lặp lại:** máy rất thấp (tầm bàn chân) nhìn lên + chân dạng rộng + từ ngữ "sprawl/open-legged" gần như luôn lỗi; đưa máy lên ngang ống chân và dùng từ trung tính ("regal, relaxed") thì chạy được. Gọi lại 1 lần là đủ, lỗi 2 lần liền thì đổi prompt.
 
 ## Dùng với từng công cụ
 

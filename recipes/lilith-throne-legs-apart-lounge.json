@@ -1,0 +1,30 @@
+{
+  "id": "lilith-throne-legs-apart-lounge",
+  "title": "Lilith ngồi ườn ra mép ngai, dạng chân hết cỡ, tay vươn ra sau trên đầu lâu (phương án C), máy tầm bàn chân, gần",
+  "status": "ĐÃ CHỐT: pose lounge v3 + camera shin-height-front-full, đúng 3/3 (v2-v4). Prompt kiểm chứng: tests/expected/lilith-throne-legs-apart-lounge.txt. Ảnh mẫu: refs/lilith/throne-legs-apart-lounge_v4.png. Còn lệch: bàn chân hơi kiễng.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1536x2048",
+    "aspect": "3:4",
+    "note": "Figma trả về 960x1280 cho 3:4"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-wide",
+    "camera/shin-height-front-full",
+    "stories/lilith-enthroned",
+    "characters/lilith/reference-diablo-head",
+    "poses/lilith-throne-legs-apart-forward.lounge",
+    "characters/lilith/body",
+    "characters/lilith/head-horn-crown",
+    "characters/lilith/collar-gorget",
+    "characters/lilith/chest-sigil",
+    "outfits/lilith-regal-gown",
+    "outfits/lilith-skirt-slit-legs-apart",
+    "jewelry/lilith-anklet-foot-chain",
+    "scenes/hell-throne",
+    "rules/anatomy-lilith-nowings",
+    "palettes/hell-crimson-black-corpse"
+  ]
+}
