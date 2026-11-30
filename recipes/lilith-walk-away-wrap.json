@@ -1,0 +1,30 @@
+{
+  "id": "lilith-walk-away-wrap",
+  "title": "Như lilith-walk-away-close, váy hai vạt chéo đè nhau như v1 (biến thể wrap=drape)",
+  "status": "wrap=drape chạy được 1/1 (ảnh đã xoá). Bản wrap=asym lỗi 2/2 nên đã xoá khối.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "960x1280",
+    "aspect": "3:4"
+  },
+  "vars": {
+    "wrap": "drape"
+  },
+  "blocks": [
+    "style/photoreal-dark-horror-full",
+    "camera/behind-her-close",
+    "stories/lilith-walk-away-worship",
+    "characters/lilith/reference-diablo-head",
+    "poses/lilith-walking-away",
+    "characters/lilith/body",
+    "characters/lilith/head-horn-crown-back",
+    "characters/lilith/collar-gorget",
+    "outfits/lilith-regal-gown-back",
+    "outfits/lilith-skirt-wrap-walking.{{wrap}}",
+    "crowds/demons-lining-path",
+    "scenes/hell-blood",
+    "rules/anatomy-lilith-nowings",
+    "palettes/hell-crimson-black-corpse"
+  ]
+}

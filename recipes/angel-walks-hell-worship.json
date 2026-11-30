@@ -1,7 +1,7 @@
 {
   "id": "angel-walks-hell-worship",
   "title": "Nữ hoàng Thiên đàng bước qua địa ngục, quỷ quỳ rạp hai bên đường",
-  "status": "CHƯA THỬ: ráp lại từ các khối chung. Prompt gốc đã kiểm chứng nằm ở prompts/archive/angel-walks-hell-worship_v5.txt",
+  "status": "CHƯA THỬ: ráp lại từ các khối chung. Prompt gốc đã kiểm chứng nằm ở outputs/angel-walks-hell-worship_v5.txt",
   "settings": {
     "tool": "Figma generate_image",
     "model": "gpt-image-2.5-sunburst",

@@ -1,8 +1,0 @@
----
-section: OUTFIT
-version: 1
-notes:
-- Biến thể của black-silk-iron-harness. Người dùng thích vùng hông ngay dưới xương hông (iliac crest / V-line) và muốn trang phục để lộ rõ chỗ này: váy cạp trễ, khoét cao bên hông chân bước, đai hạ dưới xương hông, dây chéo làm nổi đường cong. Phía trước luôn che kín.
-- Đã thử 1 lần (lilith-hell-gate-d4head_v2): váy cạp trễ, đai dưới xương hông, hai bên hông và đường V lộ rõ, dây chéo xuống vòng đùi, phía trước che kín.
----
-OUTFIT (one consistent material): fine, lightweight MATTE JET-BLACK silk. The chest top is a soft wrap of that same light silk with a thin matching silk lining underneath, wrapped across the chest in neat overlapping folds, smooth with no body details showing through. Bare midriff. A long black silk skirt worn LOW on her hips, with a HIGH-CUT HIP opening on the side of her forward leg: the silk is cut away from the waist down to the upper thigh so the whole side of her hip is bare, clearly showing her HIP BONE and the curve of the hip and the diagonal V-line running from the hip bone toward the lower abdomen; the front panel of the skirt stays fully closed and covers her completely in front. Below the opening the skirt falls long with torn hems and thin silk panels drifting in the hot wind, bare feet. Over it a fitted HARNESS of narrow blackened-iron straps with small iron rings and tiny thorn-like spikes crossing her shoulders, chest wrap and waist; a black iron belt slung LOW below the hip bones; one thin iron strap runs diagonally down across the bare hip from the belt to a thin iron garter around her upper thigh, framing the curve of the hip; black iron arm cuffs.

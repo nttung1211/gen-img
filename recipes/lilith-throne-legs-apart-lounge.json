@@ -1,7 +1,7 @@
 {
   "id": "lilith-throne-legs-apart-lounge",
   "title": "Lilith ngồi ườn ra mép ngai, dạng chân hết cỡ, tay vươn ra sau trên đầu lâu (phương án C), máy tầm bàn chân, gần",
-  "status": "ĐÃ CHỐT: pose lounge v3 + camera shin-height-front-full, đúng 3/3 (v2-v4). Prompt kiểm chứng: tests/expected/lilith-throne-legs-apart-lounge.txt. Ảnh mẫu: refs/lilith/throne-legs-apart-lounge_v4.png. Còn lệch: bàn chân hơi kiễng.",
+  "status": "ĐÃ CHỐT: pose lounge v3 + camera shin-height-front-full, đúng 3/3 (v2-v4). Prompt kiểm chứng: tests/expected/lilith-throne-legs-apart-lounge.txt. Ảnh mẫu: outputs/lilith-throne-legs-apart-lounge_v4.png. Còn lệch: bàn chân hơi kiễng.",
   "settings": {
     "tool": "Figma generate_image",
     "model": "gpt-image-2.5-sunburst",

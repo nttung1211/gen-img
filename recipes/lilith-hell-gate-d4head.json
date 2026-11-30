@@ -1,7 +1,7 @@
 {
   "id": "lilith-hell-gate-d4head",
-  "title": "Lilith ở cổng địa ngục, toàn thân như lilith-hell-gate v3, đầu theo ảnh tham chiếu Diablo IV",
-  "status": "ĐÃ CHỐT: prompt hiện tại (wings-bat-diablo v6, màng 3/4) lưu ở tests/expected/lilith-hell-gate-d4head.txt. Ảnh mẫu: refs/lilith/full-body-hell-gate_v19.png (v19 tạo bằng bản màng 2/3, khác prompt chốt đúng 2 cụm về màng cánh)",
+  "title": "Lilith ở cổng địa ngục, toàn thân, đầu theo ảnh tham chiếu Diablo IV, cánh dơi",
+  "status": "ĐÃ CHỐT: prompt hiện tại (wings-bat-diablo v6, màng 3/4) lưu ở tests/expected/lilith-hell-gate-d4head.txt. Ảnh mẫu: outputs/lilith-hell-gate-d4head_v19.png (v19 tạo bằng bản màng 2/3, khác prompt chốt đúng 2 cụm về màng cánh)",
   "settings": {
     "tool": "Figma generate_image",
     "model": "gpt-image-2.5-sunburst",

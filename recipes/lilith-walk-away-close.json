@@ -1,0 +1,28 @@
+{
+  "id": "lilith-walk-away-close",
+  "title": "Lilith (không cánh) bước đi xa máy, máy sát sau lưng, khung 3:4, không có Satan; váy hở lưng tới mông, xẻ giữa sau tới nửa đùi; sau đầu phủ giáp sừng",
+  "status": "ĐÃ CHỐT: prompt v4 (lưng v7 = v1, váy v8 = v4), chạy được 3/3 (v4, v5, v6). Prompt kiểm chứng: tests/expected/lilith-walk-away-close.txt (prompt cạnh ảnh: outputs/lilith-walk-away-close_v6.txt). Ảnh mẫu: outputs/lilith-walk-away-close_v6.png. Tránh: câu tả xương cùng (0/6), câu hai vạt chéo chi tiết (0/4); kiểu hai vạt chéo an toàn ở recipe lilith-walk-away-wrap (wrap=drape).",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "960x1280",
+    "aspect": "3:4"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-full",
+    "camera/behind-her-close",
+    "stories/lilith-walk-away-worship",
+    "characters/lilith/reference-diablo-head",
+    "poses/lilith-walking-away",
+    "characters/lilith/body",
+    "characters/lilith/head-horn-crown-back",
+    "characters/lilith/collar-gorget",
+    "outfits/lilith-regal-gown-back",
+    "outfits/lilith-skirt-center-slit-walking",
+    "crowds/demons-lining-path",
+    "scenes/hell-blood",
+    "rules/anatomy-lilith-nowings",
+    "palettes/hell-crimson-black-corpse"
+  ]
+}

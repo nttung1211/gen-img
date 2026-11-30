@@ -10,10 +10,8 @@ library/            các khối, mỗi khối một file .md
   characters/<tên>/ (identity, hair, wings, halo...)
   weapons/  outfits/  scenes/  crowds/  rules/  palettes/
 recipes/            công thức: danh sách khối + biến + thiết lập mô hình
-prompts/            prompt đã ráp (.txt để dán, .json dạng có cấu trúc)
-prompts/archive/    prompt gốc của các ảnh đẹp, giữ nguyên văn
-outputs/            ảnh đã tạo
-refs/<nhân vật>/    ảnh tham chiếu để giữ nhân vật đồng nhất
+prompts/            bản ráp tạm do `npm run build` ghi ra (.txt để dán, .json dạng có cấu trúc); không commit, xoá thoải mái
+outputs/            ảnh giữ lại; mỗi ảnh có file .txt cùng tên chứa đúng prompt đã tạo ra nó
 log/generations.jsonl  nhật ký: ảnh nào, từ công thức nào, mô hình nào, nhận xét
 tests/expected/     prompt đã kiểm chứng; dùng để chắc chắn sửa khối không làm hỏng chúng
 scripts/build.ts    ráp prompt     scripts/test.ts   kiểm tra (TypeScript, chạy thẳng bằng Node 22.18+)
@@ -70,18 +68,24 @@ Muốn kiểm tra kiểu: `npm i -D typescript @types/node` rồi `npx tsc` (đ�
 - **Mỗi chi tiết hình học chỉ tả ở một khối.** Hai khối cùng tả vị trí một bàn chân theo hai cách sẽ kéo ngược nhau (chân bị lật, chân treo thấp hơn chân trụ).
 - **Con số và mốc cụ thể ăn hơn tính từ:** "85% bề ngang ảnh", "quá rốn hai đốt ngón tay", "rộng bằng cẳng tay" thay cho "huge", "slightly", "large".
 - **Tả tích cực thứ phải thấy** thay vì chỉ cấm ("bare skin between crown and collar" tốt hơn "no hair").
+- **Bộ lọc nhạy với vùng hông/mông nhìn từ sau:** câu tả hình học hay giải phẫu ở vùng này ("sacrum", "crossing diagonally over… across her hips") làm "Image generation failed" lặp lại. Tả món đồ bằng ẩn dụ vải ("wrapped like a draped sarong… one slanted gold-trimmed edge") thì chạy được. Xem notes của outfits/lilith-skirt-wrap-walking.drape (bản "one panel crossing DIAGONALLY over the other", dù không nhắc cơ thể, vẫn lỗi 2/2).
+- **Màu trong chữ tả độ bóng sẽ nhuộm cả món đồ:** "black silk with a deep oxblood-red sheen" ra lụa đỏ sẫm; ghi "matte jet-black" và bỏ chữ màu không muốn thấy.
+- **Tuổi phải ghi bằng số:** "ageless" cho ra mặt non. Ghi tuổi cụ thể (khoảng 40) + nếp nhăn nhẹ, má hơi hóp. Ở cảnh toàn thân mặt quá nhỏ nên nếp nhăn gần như không thấy. "glowing red eyes" hay "the faintest smile" kéo nhân vật thành ác nữ cười nhếch chung chung.
+- **Sừng:** "curving back over her head… like a crown" ra sừng cừu xoắn; muốn sừng vuốt ra sau thì ghi thẳng "NOT ram horns, NOT curled".
+- **Hai phụ kiện tranh cùng một chỗ thì mô hình chỉ giữ một:** bím tóc vắt ngang đầu + vòng nguyệt quế chỉ ra đúng khoảng 1/4 số lần. Bỏ một trong hai.
+- **Cảnh có chiều sâu, nhân vật chính ở tiền cảnh quay lưng:** máy ngang ngực làm đường chân trời rơi ngang hông nhân vật, nên nhân vật ở xa bị thân che. Đặt nhân vật chính lệch một bên và ghi rõ nhân vật xa đứng "in the open space to the RIGHT of her silhouette"; cho nhân vật xa đứng trên bệ cao để nổi lên trên đường chân trời (đúng ngay lần đầu).
 - **Thử từng thay đổi một** khi cần biết cái gì có tác dụng; thử nhiều ảnh cùng prompt để biết chi tiết nào ổn định.
 - **Ràng buộc dễ đánh đổi nhau thì viết chung một câu** (ví dụ "knees stay pressed together while…"); tách hai câu thì mô hình hay bỏ một.
-- **Lỗi "Image generation failed" lặp lại:** máy rất thấp (tầm bàn chân) nhìn lên + chân dạng rộng + từ ngữ "sprawl/open-legged" gần như luôn lỗi; đưa máy lên ngang ống chân và dùng từ trung tính ("regal, relaxed") thì chạy được. Gọi lại 1 lần là đủ, lỗi 2 lần liền thì đổi prompt.
+- **Lỗi "Image generation failed" lặp lại:** máy rất thấp (tầm bàn chân) nhìn lên + chân dạng rộng + từ ngữ "sprawl/open-legged" gần như luôn lỗi (máy tầm bàn chân: 1/4 lần chạy được); đưa máy lên ngang ống chân và dùng từ trung tính ("regal, relaxed") thì chạy được. Gọi lại 1 lần là đủ, lỗi 2 lần liền thì đổi prompt. Trước khi đổi prompt, chạy lại một prompt đã chắc chắn thành công: nếu nó cũng lỗi thì là dịch vụ trục trặc (lilith-walk-away-close: 8 lần lỗi liền kể cả prompt cũ, lát sau chạy lại y hệt thì được).
 
 ## Dùng với từng công cụ
 
 - **Claude (claude.ai, Claude Desktop):** nói "dùng thư viện img-gen, công thức X, đổi khối Y". Claude đọc khối, ráp prompt, tạo ảnh qua Figma, kiểm tra và ghi nhật ký.
 - **Claude Code:** mở thư mục này; skill `.claude/skills/img-gen` hướng dẫn quy trình.
-- **Gemini (Nano Banana) / Google Flow:** chạy `npm run build -- recipes/<tên>.json`, dán nội dung `prompts/<tên>.txt`. Gemini còn nhận bản `.json`. Đính kèm ảnh trong `refs/` để giữ khuôn mặt nhân vật đồng nhất.
+- **Gemini (Nano Banana) / Google Flow:** chạy `npm run build -- recipes/<tên>.json`, dán nội dung `prompts/<tên>.txt` (hoặc file `.txt` cạnh ảnh trong `outputs/` nếu muốn đúng prompt của một ảnh cũ). Gemini còn nhận bản `.json`. Muốn giữ khuôn mặt nhân vật đồng nhất, đính kèm ảnh mẫu của cảnh (ghi ở `status` của recipe, nằm trong `outputs/`).
 
 ## Quy ước
 
 - Không sửa trực tiếp prompt đã ráp. Sửa khối, hoặc tạo khối mới nếu thay đổi chỉ dùng cho một cảnh.
 - Sau khi sửa khối, chạy `npm test`. Nếu một prompt đã kiểm chứng thay đổi, hoặc tạo khối riêng, hoặc cập nhật file trong `tests/expected/` có chủ đích.
-- Ảnh đẹp: lưu vào `outputs/`, thêm một dòng vào `log/generations.jsonl`. Khi một công thức cho ảnh đạt, lưu prompt đã ráp vào `tests/expected/`.
+- Ảnh đẹp: lưu vào `outputs/` kèm file `.txt` cùng tên chứa đúng prompt đã tạo ra nó, thêm một dòng vào `log/generations.jsonl`. Khi một công thức cho ảnh đạt, lưu prompt đã ráp vào `tests/expected/`.
