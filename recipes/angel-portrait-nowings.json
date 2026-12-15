@@ -1,7 +1,7 @@
 {
   "id": "angel-portrait-nowings",
   "title": "Queen of Heaven chân dung trung cận từ hông trở lên, 9:16, không cánh, giữa sảnh Địa ngục, thần thái Bề trên",
-  "status": "ĐÃ CHỐT: prompt hiện tại (tests/expected/angel-portrait-nowings.txt). Ảnh mẫu: outputs/angel-portrait-nowings_v1.png (node 152:2). Dây vàng chéo hông thấy ở v1 là ngẫu nhiên của model (prompt không tả), đang thử tách thành khối characters/queen-of-heaven/gold-hip-chain riêng — CHƯA đưa vào bản chốt, xem notes của khối đó.",
+  "status": "ĐÃ CHỐT: prompt hiện tại (tests/expected/angel-portrait-nowings.txt). Ảnh mẫu: outputs/angel-portrait-nowings_v1.png (node 152:2).",
   "settings": {
     "tool": "Figma generate_image",
     "model": "gpt-image-2.5-sunburst",
