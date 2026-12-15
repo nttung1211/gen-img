@@ -1,0 +1,26 @@
+{
+  "id": "angel-portrait-nowings",
+  "title": "Queen of Heaven chân dung trung cận từ hông trở lên, 9:16, không cánh, giữa sảnh Địa ngục, thần thái Bề trên",
+  "status": "ĐÃ CHỐT: prompt hiện tại (tests/expected/angel-portrait-nowings.txt). Ảnh mẫu: outputs/angel-portrait-nowings_v1.png (node 152:2). Dây vàng chéo hông thấy ở v1 là ngẫu nhiên của model (prompt không tả), đang thử tách thành khối characters/queen-of-heaven/gold-hip-chain riêng — CHƯA đưa vào bản chốt, xem notes của khối đó.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-medium",
+    "camera/medium-hips-up-portrait",
+    "stories/angel-portrait-nowings",
+    "characters/queen-of-heaven/halo",
+    "characters/queen-of-heaven/hair-side-braids",
+    "characters/queen-of-heaven/identity",
+    "poses/angel-portrait-majestic-3q",
+    "outfits/white-silk-gold-harness-top",
+    "outfits/white-silk-gold-harness-hips-only",
+    "scenes/hell-hall-portrait-bg",
+    "rules/anatomy-angel-portrait-nowings",
+    "palettes/hell-vs-white-gold-nowings"
+  ]
+}
