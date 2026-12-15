@@ -11,7 +11,7 @@
   "vars": {},
   "blocks": [
     "style/photoreal-dark-horror-medium",
-    "camera/medium-hips-up-portrait",
+    "camera/medium-hips-up-portrait-angel",
     "stories/angel-portrait-nowings",
     "characters/queen-of-heaven/halo",
     "characters/queen-of-heaven/hair-side-braids",
@@ -19,7 +19,7 @@
     "poses/angel-portrait-majestic-3q",
     "outfits/white-silk-gold-harness-top",
     "outfits/white-silk-gold-harness-hips-only",
-    "scenes/hell-hall-portrait-bg",
+    "scenes/hell-hall-portrait-bg-angel",
     "rules/anatomy-angel-portrait-nowings",
     "palettes/hell-vs-white-gold-nowings"
   ]
