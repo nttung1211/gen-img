@@ -1,0 +1,27 @@
+{
+  "id": "lilith-portrait-closeup",
+  "title": "Lilith chân dung cận cảnh từ rốn trở lên, 9:16, không cánh, nâng tay phải dính máu ở các ngón đưa nhẹ về trước và nhìn vào bàn tay",
+  "status": "ĐÃ CHỐT: prompt v6 (poses/lilith-closeup-blood-hand v3), ổn định 3/3 (v6, v9, v10 — đủ 5 ngón 3/3). Prompt kiểm chứng: tests/expected/lilith-portrait-closeup.txt. Ảnh mẫu: outputs/lilith-portrait-closeup_v6.png (giữ thêm outputs/lilith-portrait-closeup_v9.png)",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-closeup",
+    "camera/closeup-navel-up-portrait",
+    "stories/lilith-portrait-nowings",
+    "characters/lilith/reference-diablo-head",
+    "poses/lilith-closeup-blood-hand",
+    "characters/lilith/body",
+    "characters/lilith/head-horn-crown",
+    "characters/lilith/collar-gorget",
+    "characters/lilith/chest-sigil",
+    "outfits/lilith-regal-gown",
+    "scenes/hell-hall-portrait-bg",
+    "rules/anatomy-lilith-closeup-nowings",
+    "palettes/hell-crimson-black-corpse"
+  ]
+}
