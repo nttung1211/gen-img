@@ -1,0 +1,37 @@
+{
+  "id": "angel-lilith-duel-nowings",
+  "title": "Angel và Lilith giao chiến dưới địa ngục, cả hai KHÔNG cánh: khung và bố cục như angel-lilith-duel v1",
+  "status": "ĐÃ CHỐT: prompt hiện tại (tests/expected/angel-lilith-duel-nowings.txt). Ảnh mẫu: outputs/angel-lilith-duel-nowings_v5.png. Không cánh 11/11, bố cục đúng 11/11",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "2048x1152",
+    "aspect": "16:9"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-wide",
+    "camera/side-duel-wide",
+    "compositions/angel-vs-lilith.left",
+    "stories/angel-lilith-clash-nowings",
+    "poses/angel-defensive-stance.left",
+    "weapons/sword-shield-guard.left",
+    "characters/queen-of-heaven/halo",
+    "characters/queen-of-heaven/hair-side-braids",
+    "characters/queen-of-heaven/identity",
+    "weapons/glow-subtle",
+    "outfits/white-silk-gold-harness",
+    "poses/lilith-diving-attack.right",
+    "effects/blood-orb-charging",
+    "characters/lilith/reference-diablo-head",
+    "characters/lilith/body",
+    "characters/lilith/head-horn-crown",
+    "characters/lilith/collar-gorget",
+    "characters/lilith/chest-sigil",
+    "outfits/lilith-regal-gown",
+    "outfits/lilith-skirt-flying",
+    "scenes/hell-blood",
+    "rules/anatomy-angel-lilith-nowings",
+    "palettes/hell-duel-white-vs-corpse-nowings"
+  ]
+}
