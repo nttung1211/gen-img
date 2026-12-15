@@ -1,0 +1,28 @@
+{
+  "id": "lilith-portrait-nowings",
+  "title": "Lilith chân dung trung cận từ hông trở lên, 9:16, không cánh, đứng xoay nhẹ 3/4 giữa sảnh Địa ngục, khuôn mặt thần thái lạnh lùng kiêu hãnh",
+  "status": "ĐÃ CHỐT: đạt ngay lần đầu (v1). Prompt kiểm chứng: tests/expected/lilith-portrait-nowings.txt. Ảnh mẫu: outputs/lilith-portrait-nowings_v1.png",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-medium",
+    "camera/medium-hips-up-portrait",
+    "stories/lilith-portrait-nowings",
+    "characters/lilith/reference-diablo-head",
+    "poses/lilith-standing-portrait-3q",
+    "characters/lilith/body",
+    "characters/lilith/head-horn-crown",
+    "characters/lilith/collar-gorget",
+    "characters/lilith/chest-sigil",
+    "outfits/lilith-regal-gown",
+    "outfits/lilith-skirt-hips-only",
+    "scenes/hell-hall-portrait-bg",
+    "rules/anatomy-lilith-portrait-nowings",
+    "palettes/hell-crimson-black-corpse"
+  ]
+}
