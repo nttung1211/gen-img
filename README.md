@@ -58,6 +58,7 @@ npm run list                    # xem toàn bộ khối và ghi chú
 npm run list -- hair            # lọc theo từ khoá
 npm test                        # kiểm tra các prompt đã kiểm chứng vẫn giữ nguyên
 npm run gallery                 # xem ảnh và prompt tại http://localhost:3333 (IMAGES_DIR=... để đổi thư mục ảnh)
+                                # truy cập từ xa: chạy một lần `tailscale serve --bg 3333` (server chỉ nghe 127.0.0.1)
 ```
 
 Có thể gọi thẳng: `node scripts/build.ts ...`, `node scripts/test.ts`.

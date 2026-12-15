@@ -6,7 +6,9 @@
  *
  * Ảnh lấy từ IMAGES_DIR (mặc định: outputs/). Prompt của ảnh là file .txt
  * cùng tên nằm cạnh ảnh; thông tin thêm lấy từ log/generations.jsonl.
- * Lắng nghe mọi địa chỉ mạng nên truy cập được qua Tailscale.
+ * Mặc định chỉ nghe 127.0.0.1 (máy khác trong LAN không vào được).
+ * Truy cập từ xa qua Tailscale: chạy một lần `tailscale serve --bg 3333`,
+ * rồi mở https://<tên-máy>.<tailnet>.ts.net. Muốn nghe địa chỉ khác: HOST=...
  */
 import express from "express";
 import type { Request, Response } from "express";
@@ -18,6 +20,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const IMAGES_DIR = resolve(process.env.IMAGES_DIR ?? join(ROOT, "outputs"));
 const LOG_FILE = join(ROOT, "log", "generations.jsonl");
 const PORT = Number(process.env.PORT ?? 3333);
+const HOST = process.env.HOST ?? "127.0.0.1";
 const IMAGE_EXT = new Set([".png", ".jpg", ".jpeg", ".webp", ".gif"]);
 
 interface LogEntry {
@@ -147,7 +150,7 @@ app.get("/", (_req: Request, res: Response) => {
   res.send(
     page(
       "Gallery",
-      `<header><h1>Gallery</h1><span>${images.length} ảnh · ${esc(IMAGES_DIR)}</span></header>
+      `<header><h1>Gallery</h1><span>${images.length} ảnh</span></header>
 <main class="grid">${cards || '<p class="muted">Chưa có ảnh nào.</p>'}</main>`,
     ),
   );
@@ -221,6 +224,6 @@ app.get("/files/:name", (req: Request, res: Response) => {
   res.sendFile(name, { root: IMAGES_DIR, maxAge: "1h" });
 });
 
-app.listen(PORT, () => {
-  console.log(`Gallery: http://localhost:${PORT}  (ảnh: ${IMAGES_DIR})`);
+app.listen(PORT, HOST, () => {
+  console.log(`Gallery: http://${HOST}:${PORT}  (ảnh: ${IMAGES_DIR})`);
 });
