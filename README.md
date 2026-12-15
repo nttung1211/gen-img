@@ -15,6 +15,7 @@ outputs/            ảnh giữ lại (ảnh không lưu trong git, chỉ nằm 
 log/generations.jsonl  nhật ký: ảnh nào, từ công thức nào, mô hình nào, nhận xét
 tests/expected/     prompt đã kiểm chứng; dùng để chắc chắn sửa khối không làm hỏng chúng
 scripts/build.ts    ráp prompt     scripts/test.ts   kiểm tra (TypeScript, chạy thẳng bằng Node 22.18+)
+server/index.ts     web xem ảnh (Express, cổng 3333)
 ```
 
 ## Khối (block)
@@ -56,6 +57,7 @@ npm run build -- recipes/angel-foot-on-satan.json --set angel_side=right
 npm run list                    # xem toàn bộ khối và ghi chú
 npm run list -- hair            # lọc theo từ khoá
 npm test                        # kiểm tra các prompt đã kiểm chứng vẫn giữ nguyên
+npm run gallery                 # xem ảnh và prompt tại http://localhost:3333 (IMAGES_DIR=... để đổi thư mục ảnh)
 ```
 
 Có thể gọi thẳng: `node scripts/build.ts ...`, `node scripts/test.ts`.

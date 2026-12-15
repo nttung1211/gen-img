@@ -9,7 +9,12 @@
     "verbatimModuleSyntax": true,
     "noEmit": true,
     "strict": true,
-    "types": ["node"]
+    "types": [
+      "node"
+    ]
   },
-  "include": ["scripts"]
+  "include": [
+    "scripts",
+    "server"
+  ]
 }
