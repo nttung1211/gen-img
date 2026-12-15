@@ -12,3 +12,5 @@ description: Build, generate and iterate on images using the img-gen block libra
 5. **Check before showing.** Zoom into hands, weapons (one per hand, correct side), eyes, halo, chest coverage, braids, and the requested pose. Report honestly what did not come out.
 6. **Record.** Save good images to `outputs/` with a same-name `.txt` holding the exact prompt that produced it, append a line to `log/generations.jsonl`. When a fix works, write it into the relevant block's `notes`, bump `version`, then run `npm test`. If a verified prompt changes on purpose, update `tests/expected/`.
 7. **Keep blocks reusable.** Scene-specific wording (e.g. "lit red from below", "hot wind") belongs in a separate block or a variant, not in character/outfit blocks used elsewhere.
+8. **Worktree cleanup.** Because generated images (`outputs/*.png`) are gitignored, ALWAYS copy every finalized/kept image from the worktree's `outputs/` into the main repository's `outputs/` (and verify the copies exist) BEFORE removing the worktree.
+
