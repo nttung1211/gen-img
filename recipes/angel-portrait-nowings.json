@@ -1,7 +1,7 @@
 {
   "id": "angel-portrait-nowings",
   "title": "Queen of Heaven chân dung trung cận từ hông trở lên, 9:16, không cánh, giữa sảnh Địa ngục, thần thái Bề trên",
-  "status": "ĐÃ CHỐT: prompt hiện tại (tests/expected/angel-portrait-nowings.txt). Ảnh mẫu: outputs/angel-portrait-nowings_v1.png (node 152:2).",
+  "status": "ĐÃ CHỐT: khoá trang phục áo + váy 4 vòng O-ring / 4 tà treo độc lập (2 tà bên võng lộ ô da cong dưới đai hông, tà trước võng nhẹ ~1 cm, 2 đường xẻ đùi cao đối xứng) với thang kích thước chuẩn 1 / 1.5 / 3 / 4.5 / 4.5 cm, hoa văn lá nguyệt quế khắc mảnh trên vòng tay/đai chính và bao cổ tay vàng. Ảnh mẫu chân dung chốt: outputs/angel-portrait-nowings_v23.png (node 174:3).",
   "settings": {
     "tool": "Figma generate_image",
     "model": "gpt-image-2.5-sunburst",
