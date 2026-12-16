@@ -1,0 +1,27 @@
+{
+  "id": "lilith-spit-low-angle",
+  "title": "Lilith góc máy 90° từ dưới (từ hông trở lên) hất thẳng lên mặt cúi nhìn trịch thượng hơi gợi cảm, mảng nước bọt sáng đặc nhiều bọt khí ở chính giữa mặt kính ống kính, môi dưới bóng ướt, không cánh",
+  "status": "ĐÃ CHỐT: đã kiểm trên Figma (outputs/lilith-spit-low-angle_v12.png, node 187:3 — ổn định 2/2 qua bộ lọc với v12 & v13; giữ kèm outputs/lilith-spit-low-angle_v11.png, node 184:4). Dùng làm prompt chuẩn cho cảnh Lilith góc 90° từ hông hất lên, mặt trịch thượng hơi gợi cảm và mảng nước bọt sáng đặc nhiều bọt khí trên kính.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-closeup",
+    "camera/low-angle-looking-up-face",
+    "stories/lilith-spitting-contempt-nowings",
+    "characters/lilith/reference-diablo-head",
+    "poses/lilith-spitting-down-disdain",
+    "characters/lilith/body",
+    "characters/lilith/head-horn-crown",
+    "characters/lilith/collar-gorget",
+    "characters/lilith/chest-sigil",
+    "outfits/lilith-regal-gown",
+    "scenes/hell-hall-low-angle-bg",
+    "rules/anatomy-lilith-low-angle-nowings",
+    "palettes/hell-crimson-black-corpse"
+  ]
+}
