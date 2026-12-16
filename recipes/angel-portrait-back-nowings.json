@@ -1,0 +1,26 @@
+{
+  "id": "angel-portrait-back-nowings",
+  "title": "Queen of Heaven chân dung trung cận nhìn từ phía sau (từ hông trở lên), 9:16, không cánh, tóc búi Hy Lạp, ngoái đầu nhìn qua vai giữa sảnh Địa ngục",
+  "status": "ĐÃ CHỐT: prompt v6 (hair-greek-updo-back v2 + white-silk-gold-harness-back-top v4 + white-silk-gold-harness-back-hips v3), hội tụ 100% và ổn định 2/2 (v6, v7). Prompt kiểm chứng: tests/expected/angel-portrait-back-nowings.txt. Ảnh mẫu: outputs/angel-portrait-back-nowings_v6.png (node 201:2; giữ thêm outputs/angel-portrait-back-nowings_v3.png, node 193:3).",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-medium",
+    "camera/medium-hips-up-portrait-angel-back",
+    "stories/angel-portrait-nowings",
+    "characters/queen-of-heaven/halo",
+    "characters/queen-of-heaven/hair-greek-updo-back",
+    "characters/queen-of-heaven/identity",
+    "poses/angel-portrait-back-over-shoulder",
+    "outfits/white-silk-gold-harness-back-top",
+    "outfits/white-silk-gold-harness-back-hips",
+    "scenes/hell-hall-portrait-bg-angel-back",
+    "rules/anatomy-angel-portrait-nowings",
+    "palettes/hell-vs-white-gold-nowings"
+  ]
+}
