@@ -1,0 +1,29 @@
+{
+  "id": "angel-hell-walk-lilith-outfit",
+  "title": "Queen of Heaven bước về phía máy giữa Địa ngục, mặc trang phục Lilith (cổ & ngực trần, chân trần), không cánh, không hào quang, máu ở ngón tay và bàn chân, 9:16 toàn thân",
+  "status": "ĐÃ CHỐT: người dùng chọn v2 (outputs/angel-hell-walk-lilith-outfit_v2.png, Figma node 198:2). Prompt kiểm chứng lưu ở tests/expected/angel-hell-walk-lilith-outfit.txt. Bỏ cụm 'completely bare human skin' và 'with no wounds' ở extra giúp vượt bộ lọc ổn định 2/2.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-full",
+    "camera/tight-full-body-frontal-angel-barefoot",
+    "characters/queen-of-heaven/identity",
+    "characters/queen-of-heaven/hair-side-braids",
+    "poses/angel-walking-toward-camera-barefoot",
+    "outfits/lilith-regal-gown",
+    "outfits/lilith-skirt-slit-walking",
+    "scenes/hell-hall-portrait-bg-angel",
+    "rules/anatomy-angel-full-nowings-nohalo",
+    "palettes/hell-dark-gown-silver-gold"
+  ],
+  "extra": [
+    "She is completely alone in the vast dark hall of Hell — no demons, no crowd, no weapons. No wings on her back, no halo above her head.",
+    "Her neck and collarbones are unadorned — no neck collar, no gorget, and no chest gem or sigil. Her ankles and bare feet are completely unadorned — no anklets, no foot chains, no sandals or footwear.",
+    "The fingers of both hands and the toes and tops of both bare feet carry visible dark red bloodstains. All skin is intact."
+  ]
+}
