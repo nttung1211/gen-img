@@ -1,0 +1,28 @@
+{
+  "id": "lilith-walk-angel-portrait-back",
+  "title": "Lilith bước nhẹ, nhìn thẳng về phía trước, từ sau lưng đến giữa đùi",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-medium",
+    "camera/lilith-back-mid-thigh",
+    "characters/lilith/head-horn-crown-back-open-neck",
+    "poses/lilith-walk-back",
+    "outfits/white-silk-gold-harness-back-top-armbands",
+    "outfits/white-silk-gold-harness-back-thighs",
+    "stories/lilith-walk-angel-portrait-back",
+    "characters/lilith/body"
+  ],
+  "extra": [
+    "Relaxed arms slightly clear of hips, long fingers with dark nails.",
+    "Both arms relaxed beside the hips, bare wrists, natural hands with five fingers each and dark nails. A drop of fresh blood clings to her bloodstained fingertips. A few small crimson flecks on the white silk top and skirt. No gore.",
+    "Ahead of her, a vast vaulted hall of Hell, dark Gothic stone pillars, glowing lava cascades and drifting sparks. Thin crimson rim light on her silhouette and soft cool light across her back. No text.",
+    "Tight framing: fingertips close to the bottom edge, just a little space below them. Keep the complete horn crown centered and fully visible. The back of her head, nape and spine are aligned on the vertical centerline. Both horns equally visible. No turn of the head, no visible face or profile. The flowing opaque back panel covers the seat completely."
+  ],
+  "status": "ĐÃ CHỐT: outputs/lilith-walk-angel-portrait-back_v8.png (node 235:3). Giữ nguyên characters/lilith/body v4 và trang phục Angel, cổ tay trần."
+}

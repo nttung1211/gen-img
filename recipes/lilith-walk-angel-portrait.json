@@ -1,0 +1,27 @@
+{
+  "id": "lilith-walk-angel-portrait",
+  "title": "Lilith mặc áo Angel v11 bước nhẹ, chính diện từ giữa đùi lên",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-medium",
+    "camera/lilith-frontal-mid-thigh",
+    "characters/lilith/reference-diablo-head",
+    "characters/lilith/head-horn-crown",
+    "outfits/white-silk-gold-harness-top-armbands",
+    "outfits/white-silk-gold-harness-thighs",
+    "stories/lilith-walk-angel-portrait",
+    "characters/lilith/body"
+  ],
+  "extra": [
+    "Strictly frontal: face centered, head upright without tilt or turn, shoulders level and square to camera. BOTH eyes looking directly into the lens. Languid half-lowered eyelids, chin slightly raised, dark lips softly parted, aloof royal elegance with a hint of sensuality. She takes one small graceful step directly towards the camera, her right thigh gently advancing beneath the drifting silk. Slight weight shift, opposite hand just a little forward. No lunging.",
+    "Both arms relaxed beside the hips, bare wrists, natural hands with five fingers each and dark nails. A drop of fresh blood clings to her bloodstained fingertips. A few small crimson flecks on the white silk top and skirt. No gore.",
+    "Behind her the vaulted hall of Hell recedes in smoky layers of black Gothic columns, distant magma falls, drifting ash and glowing embers. Thin crimson backlight traces her horns and shoulders against dark smoke. Cool soft frontal light catches both eyes and the gold. No lettering."
+  ],
+  "status": "ĐÃ CHỐT: outputs/lilith-walk-angel-portrait_v8.png (node 238:2). Giữ nguyên characters/lilith/body v4 và trang phục Angel, cổ tay trần. Giữ thêm outputs/lilith-walk-angel-portrait_v7.png (node 238:3)."
+}
