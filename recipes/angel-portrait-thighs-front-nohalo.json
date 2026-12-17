@@ -1,0 +1,25 @@
+{
+  "id": "angel-portrait-thighs-front-nohalo",
+  "title": "Queen of Heaven chân dung từ đùi trở lên, góc thẳng ngang tầm, nhìn thẳng vào camera, 9:16, không cánh, không hào quang",
+  "status": "ĐÃ CHỐT: outputs/angel-portrait-thighs-front-nohalo_v8.png (node 236:3) — 9:16 từ đùi trở lên, đỉnh đầu & vòng nguyệt quế sát cạnh trên (camera v3), góc thẳng ngang tầm, nhìn thẳng vào camera, không cánh, không hào quang, pose rút gọn v2 giữ đúng dáng săn chắc gọn tự nhiên của identity v4 + áo mở chữ V ngược v11 + hông/váy 4 O-ring + cặp vòng đùi lá nguyệt quế 2.5 cm.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-medium",
+    "camera/medium-thighs-up-portrait-angel-level",
+    "stories/angel-portrait-nowings",
+    "characters/queen-of-heaven/hair-side-braids",
+    "characters/queen-of-heaven/identity",
+    "poses/angel-portrait-front-level",
+    "outfits/white-silk-gold-harness-top",
+    "outfits/white-silk-gold-harness-hips-thighs",
+    "scenes/hell-hall-portrait-bg-angel",
+    "rules/anatomy-angel-portrait-thighs-nowings-nohalo",
+    "palettes/hell-vs-white-gold-nowings"
+  ]
+}

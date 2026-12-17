@@ -1,0 +1,12 @@
+---
+section: CAMERA
+join: space
+version: 3
+notes:
+- Khung dọc 9:16 chân dung trung-rộng từ đùi trở lên (cắt ngang khoảng giữa-dưới đùi, trên đầu gối) cho Angel, góc máy thẳng ngang tầm (level, không hất từ dưới lên).
+- Khác camera/medium-hips-up-portrait-angel: kéo lùi máy để lấy trọn vùng đùi, hai đường xẻ đùi cao của váy lụa và cặp vòng đùi lá nguyệt quế vàng; góc máy ngang phẳng thẳng diện thay vì hất nhẹ; không nhắc halo để tránh hiệu ứng voi hồng khi tạo ảnh không hào quang.
+- Không tả góc xoay thân hay hướng tay (đã ở khối pose) để tránh hai khối kéo ngược nhau.
+- v2 (người dùng yêu cầu): đẩy đỉnh đầu và vòng nguyệt quế vàng sát cạnh trên của ảnh (hầu như không chừa khoảng trống trên đầu, chỉ còn dải tối mảnh ~1–2% chiều cao khung để không bị cắt đỉnh đầu/vòng nguyệt quế), nhân vật chiếm ~97–98% chiều cao khung (v1 chừa khoảng trống trên đầu ~8–10%).
+- v3: bỏ từ "monumental" (dễ đẩy cảm giác hình thể to nặng) và bỏ câu lặp phần chiếm 97–98% chiều cao (vì đã tả rõ đỉnh sát mép trên và đáy cắt ở dưới đùi ngay phía trước), rút gọn còn "She is centered in the frame.".
+---
+Camera positioned straight in front of her at mid-torso height on a completely level horizontal axis — strict straight-on eye-level frontal perspective, NOT angled upward and NOT angled downward — framed as a vertical 9:16 MEDIUM-LONG THREE-QUARTER PORTRAIT extending from her lower-mid thighs (above her knees) all the way up to the very top edge of the frame. The crown of her silver-white hair and the uppermost tips of her golden laurel wreath sit tightly right next to the top edge of the image with virtually zero headroom — leaving only a razor-thin sliver of dark space (about 1 to 2 percent of the frame height) right at the top border so her head and laurel wreath are almost touching the top edge yet never cut off. Everything from her golden laurel wreath down through her head, torso, hips, full arms and hands, upper thighs, high silk skirt slits, and gold thigh bands fits cleanly inside the frame, and the bottom edge cuts cleanly across her lower-mid thighs above her knees so her knees, calves, and feet remain outside the frame. She is centered in the frame. Captured on an 85mm cinema portrait lens with a shallow depth of field: her face, eyes, hair braids, white silk, and gold harness and thigh-band details are tack-sharp with extreme micro-detail, while the Hell background falls into soft atmospheric blur.
