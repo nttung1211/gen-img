@@ -8,7 +8,7 @@
     "requested_size": "1152x2048",
     "aspect": "9:16"
   },
-  "vars": {},
+  "vars": { "pose": "3q" },
   "blocks": [
     "style/photoreal-dark-horror-medium",
     "camera/medium-hips-up-portrait-angel",
@@ -16,7 +16,7 @@
     "characters/queen-of-heaven/halo",
     "characters/queen-of-heaven/hair-side-braids",
     "characters/queen-of-heaven/identity",
-    "poses/angel-portrait-majestic-3q",
+    "poses/angel-portrait-majestic-{{pose}}",
     "outfits/white-silk-gold-harness-top",
     "outfits/white-silk-gold-harness-hips-only",
     "scenes/hell-hall-portrait-bg-angel",
