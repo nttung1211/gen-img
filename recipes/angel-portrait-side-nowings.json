@@ -1,0 +1,26 @@
+{
+  "id": "angel-portrait-side-nowings",
+  "title": "Queen of Heaven chân dung trung cận góc nghiêng hoàn toàn 90° từ bên trái (quay mặt sang phải), 9:16, không cánh, tóc búi Hy Lạp, giữa sảnh Địa ngục",
+  "status": "ĐÃ CHỐT: góc nghiêng turnaround 90° quay sang phải ảnh, hai tay buông thẳng tự nhiên; đồng bộ hình thể mới (identity v4), áo chữ V ngược (white-silk-gold-harness-side-top), váy 4 O-ring võng ~1 cm (white-silk-gold-harness-side-hips) và tóc búi Hy Lạp. Prompt kiểm chứng: tests/expected/angel-portrait-side-nowings.txt. Ảnh mẫu chốt: outputs/angel-portrait-side-nowings_v9.png (node 252:3).",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-medium",
+    "camera/medium-hips-up-portrait-angel-side",
+    "stories/angel-portrait-nowings",
+    "characters/queen-of-heaven/halo",
+    "characters/queen-of-heaven/hair-greek-updo-side",
+    "characters/queen-of-heaven/identity",
+    "poses/angel-portrait-side-right",
+    "outfits/white-silk-gold-harness-side-top",
+    "outfits/white-silk-gold-harness-side-hips",
+    "scenes/hell-hall-portrait-bg-angel-side",
+    "rules/anatomy-angel-portrait-side-nowings",
+    "palettes/hell-vs-white-gold-nowings"
+  ]
+}

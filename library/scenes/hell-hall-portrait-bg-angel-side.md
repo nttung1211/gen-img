@@ -1,0 +1,8 @@
+---
+section: SCENE
+version: 1
+notes:
+- Bản góc nghiêng 90° (quay mặt sang phải ảnh) của scenes/hell-hall-portrait-bg-angel: nền sảnh Địa ngục mờ xa (trụ đá đen cháy, vòm sọ có sừng mờ sâu phía xa, xích gỉ, dung nham và tro bụi).
+- Ánh lửa đỏ cam phía sâu làm viền rim light mảnh sắc dọc sống mũi/cằm/ngực phía trước (bên phải) và dọc búi tóc/gáy/đường lưng phía sau (bên trái); ánh sáng lạnh dịu phía máy chiếu rõ góc mặt nghiêng, bím tóc thái dương, vòng bắp tay, bao cổ tay, đai hông và nếp lụa.
+---
+BACKGROUND (softly out of focus in the vast cavernous dark hall of Hell): towering gothic pillars of charred black stone, the dim distant silhouette of a colossal horned skull archway far in the cavernous depths, faint hanging rusted chains, and deep glowing rivers of molten magma and smoldering embers in the far distance, with drifting ash and thin sulfur smoke in the dark air. Dramatic deep crimson-orange firelight from the glowing depths carves a crisp thin rim light along both her front profile silhouette (forehead, nose, chin, white silk bust curve, and bare midriff on the RIGHT edge of her figure) and her rear silhouette (silver-white chignon, bare nape, sculpted back, and rear silk drape on the LEFT edge of her figure), while leaving deep dark shadow directly behind her head and floating halo so her profile, golden laurel wreath, and radiant halo stand out in stark relief. Soft cool dim key light from above and camera-left gently sculpts her left facial profile, temple braids, lean toned left shoulder and arm, embossed laurel-leaf gold cuff, bracer, hip belt, O-rings, and lustrous white silk folds without washing them out. No gore.
