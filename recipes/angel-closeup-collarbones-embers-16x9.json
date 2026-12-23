@@ -1,0 +1,24 @@
+{
+  "id": "angel-closeup-collarbones-embers-16x9",
+  "title": "Queen of Heaven chân dung cận ngang 16:9 từ xương quai xanh trở lên, mặt căn giữa, hơi cúi nhẹ, gió nhẹ & tàn lửa bay trước mặt dưới Địa ngục, không hào quang",
+  "status": "ĐÃ CHỐT: prompt rút gọn v4 (outfits/white-silk-gold-harness-collarbones v4 + camera v4 + rules v4 + scene-windy v2), ổn định 12/12 (v11–v22: cắt chuẩn nửa trên O-ring vàng tại đường xương quai xanh + 2 dây halter nguyên bản + gió mạnh cuốn tóc bạc & tàn lửa bay). Prompt kiểm chứng: tests/expected/angel-closeup-collarbones-embers-16x9.txt. Ảnh mẫu chốt chính: outputs/angel-closeup-collarbones-embers-16x9_v22.png (node 271:3); giữ thêm bản trần vai tham khảo: outputs/angel-closeup-collarbones-embers-16x9_v1.png (node 260:2).",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "2048x1152",
+    "aspect": "16:9"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-face-closeup",
+    "camera/closeup-collarbones-up-portrait-angel-16x9",
+    "stories/angel-portrait-nowings",
+    "characters/queen-of-heaven/hair-side-braids",
+    "characters/queen-of-heaven/identity",
+    "poses/angel-closeup-front-majestic-shoulders",
+    "outfits/white-silk-gold-harness-collarbones",
+    "scenes/hell-hall-closeup-embers-windy",
+    "rules/anatomy-angel-closeup-collarbones-up-nohalo",
+    "palettes/hell-closeup-silver-gold-embers"
+  ]
+}
