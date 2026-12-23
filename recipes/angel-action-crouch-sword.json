@@ -1,0 +1,24 @@
+{
+  "id": "angel-action-crouch-sword",
+  "title": "Queen of Heaven ngồi xổm tấn thấp chiến đấu (theo PoseMy.Art female_action_poses1.pma), tay phải chống sàn, tay trái duỗi ngang cầm kiếm vàng-trắng, không cánh, không hào quang, 16:9",
+  "status": "BẢN CÓ KIẾM (các ảnh thử v1–v5 đã dọn; người dùng chọn chốt bản không kiếm angel-action-crouch-unarmed_v7.png). Giữ lại recipe & khối (camera v2 + pose v2 cầm kiếm ngược hướng B trục thẳng 180° ổn định 2/2 ở v4–v5) để tái sử dụng khi cần.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "2048x1152",
+    "aspect": "16:9"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-full",
+    "camera/wide-action-crouch-16x9",
+    "stories/angel-action-crouch-nowings-nohalo",
+    "characters/queen-of-heaven/hair-side-braids",
+    "characters/queen-of-heaven/identity",
+    "poses/angel-action-crouch-sword",
+    "outfits/white-silk-gold-harness",
+    "scenes/hell-hall-portrait-bg-angel",
+    "rules/anatomy-angel-sandals-nowings-nohalo",
+    "palettes/hell-vs-white-gold-nowings"
+  ]
+}

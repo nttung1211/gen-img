@@ -1,0 +1,24 @@
+{
+  "id": "angel-action-crouch-unarmed",
+  "title": "Queen of Heaven ngồi xổm tấn thấp (theo PoseMy.Art female_action_poses1.pma), không vũ khí — tay phải chống sàn, tay trái duỗi ngang giữ thăng bằng với bàn tay mở trống, không cánh, không hào quang, 16:9",
+  "status": "ĐÃ CHỐT: outputs/angel-action-crouch-unarmed_v7.png (Figma file z67eF1LvOUO9qdbDUasigh, node 3:4 — hội tụ 100% mọi chi tiết: sạch không dây thừa dưới ngực + đủ 4 dây X vàng + thấy rõ cả 2 vòng O-ring hông 3 cm + 5 ngón mỗi tay/chân; ổn định 7/7). Prompt kiểm chứng: tests/expected/angel-action-crouch-unarmed.txt. Dùng base Angel chốt mới nhất (identity v4 + hair-side-braids v2 + white-silk-gold-harness v13 + hell-hall-portrait-bg-angel), khung 60–65% cân bằng 2 chân.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "2048x1152",
+    "aspect": "16:9"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-full",
+    "camera/wide-action-crouch-unarmed-16x9",
+    "stories/angel-action-crouch-nowings-nohalo",
+    "characters/queen-of-heaven/hair-side-braids",
+    "characters/queen-of-heaven/identity",
+    "poses/angel-action-crouch-unarmed",
+    "outfits/white-silk-gold-harness",
+    "scenes/hell-hall-portrait-bg-angel",
+    "rules/anatomy-angel-sandals-nowings-nohalo",
+    "palettes/hell-vs-white-gold-nowings"
+  ]
+}

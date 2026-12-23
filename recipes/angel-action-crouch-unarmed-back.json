@@ -1,0 +1,25 @@
+{
+  "id": "angel-action-crouch-unarmed-back",
+  "title": "Queen of Heaven ngồi xổm tấn thấp nhìn từ PHÍA SAU (theo PoseMy.Art female_action_poses1.pma), không vũ khí — tay trái duỗi ngang giữ thăng bằng bàn tay mở trống bên trái ảnh, tay phải chống sàn phía trước đùi phải bên phải ảnh, không cánh, không hào quang, 16:9",
+  "status": "ĐÃ CHỐT: outputs/angel-action-crouch-unarmed-back_v5.png (Figma file z67eF1LvOUO9qdbDUasigh, node 5:3 — đủ 6/6 đầu mối O-ring lưng đúng mép trên + sạch mép dưới lụa + đủ 100% phụ kiện + tay phải chống phía trước đùi 100% + nền sạch không cờ sao; ổn định 6/6). Prompt kiểm chứng: tests/expected/angel-action-crouch-unarmed-back.txt. Đồng bộ bộ trang phục sau lưng đã chốt (white-silk-gold-harness-back-top v5 + back-full-skirt + tóc búi Hy Lạp lộ vòng O-ring lưng 4.5 cm), khung 60–65% cân bằng 2 chân.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "2048x1152",
+    "aspect": "16:9"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-full",
+    "camera/wide-action-crouch-unarmed-back-16x9",
+    "stories/angel-action-crouch-nowings-nohalo",
+    "characters/queen-of-heaven/hair-greek-updo-back-forward",
+    "characters/queen-of-heaven/identity-back",
+    "poses/angel-action-crouch-unarmed-back",
+    "outfits/white-silk-gold-harness-back-top",
+    "outfits/white-silk-gold-harness-back-full-skirt",
+    "scenes/hell-hall-action-bg-angel-back-unarmed",
+    "rules/anatomy-angel-sandals-nowings-nohalo",
+    "palettes/hell-vs-white-gold-nowings"
+  ]
+}
