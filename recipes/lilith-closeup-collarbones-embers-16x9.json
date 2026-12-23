@@ -1,0 +1,27 @@
+{
+  "id": "lilith-closeup-collarbones-embers-16x9",
+  "title": "Lilith chân dung cận ngang 16:9 từ xương quai xanh trở lên đối ứng với Angel, mặt hơi cúi nhẹ, gió & tàn lửa bay ngược chiều từ phải sang trái, nền Ngai vàng Địa ngục mờ xa bên phải",
+  "status": "ĐÃ CHỐT: bản sạch + chest-sigil-veins v1 (camera v2 + pose v3 + outfit v2 + scene v3 + rules v2), ổn định 4/4 (v6–v9: mạch máu xanh đen tỏa rõ từ viên ngọc ngực, cổ sạch 100% không tóc, light wrap & tàn lửa bay ngược chiều từ phải sang trái, đối ứng 180° với Angel v22). Prompt kiểm chứng: tests/expected/lilith-closeup-collarbones-embers-16x9.txt. Ảnh mẫu chốt chính: outputs/lilith-closeup-collarbones-embers-16x9_v7.png (file odQz5TFEmtTlMJ2md2pN1q, node 275:3).",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "2048x1152",
+    "aspect": "16:9"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-face-closeup",
+    "camera/closeup-collarbones-up-portrait-lilith-16x9",
+    "stories/lilith-portrait-nowings",
+    "characters/lilith/reference-diablo-head",
+    "characters/lilith/body",
+    "characters/lilith/head-horn-crown",
+    "characters/lilith/collar-gorget",
+    "characters/lilith/chest-sigil-veins",
+    "poses/lilith-closeup-front-majestic",
+    "outfits/lilith-regal-gown-collarbones",
+    "scenes/hell-throne-closeup-embers-windy-reverse",
+    "rules/anatomy-lilith-closeup-collarbones-nowings",
+    "palettes/hell-crimson-black-corpse"
+  ]
+}
