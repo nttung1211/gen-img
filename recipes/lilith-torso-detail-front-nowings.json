@@ -1,0 +1,24 @@
+{
+  "id": "lilith-torso-detail-front-nowings",
+  "title": "Lilith 3:4 macro đặc tả chi tiết trang phục & da từ đúng mép đai hông lên đến vai/xương quai xanh, đứng thẳng chính diện đối xứng, chest-sigil-veins v1, sạch máu, không cánh",
+  "status": "ĐÃ CHỐT: outputs/lilith-torso-detail-front-nowings_v3.png (Figma file 0wOTlxfi0oolPADG5btEDi, node 15:2) — 3:4 macro cắt sát từ mép dưới đai hông lên đỉnh vai/xương quai xanh, ổn định 2/2 qua bộ lọc (v3–v4: da xác chết xám lạnh bán trong mờ, lỗ chân lông khô, 0% lông tơ/sẹo/mồ hôi/máu, mạng mạch máu xanh đen đa tầng tỏa từ viên ngọc xương ức, corset vảy kim loại đen & hoa văn baroque 3D viền vàng cổ). Prompt kiểm chứng: tests/expected/lilith-torso-detail-front-nowings.txt.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1536x2048",
+    "aspect": "3:4"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-detail",
+    "camera/detail-hips-to-shoulders-lilith-3x4",
+    "stories/lilith-torso-detail-nowings",
+    "poses/lilith-torso-detail-front",
+    "characters/lilith/body-torso-detail",
+    "characters/lilith/chest-sigil-veins",
+    "outfits/lilith-regal-gown-torso-macro",
+    "scenes/hell-hall-torso-detail-bg-lilith",
+    "rules/anatomy-lilith-torso-detail-nowings",
+    "palettes/hell-crimson-black-corpse"
+  ]
+}
