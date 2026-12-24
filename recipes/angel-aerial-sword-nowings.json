@@ -1,0 +1,25 @@
+{
+  "id": "angel-aerial-sword-nowings",
+  "title": "Queen of Heaven toàn thân 9:16 bay lao vào chém giữa sảnh Địa ngục, hai tay cầm kiếm sau đầu, mặt nhìn hướng chém, gió & tàn lửa đa lớp theo đà lao, không cánh, không hào quang",
+  "status": "ĐÃ CHỐT: outputs/angel-aerial-sword-nowings_v11.png (Figma file 0wOTlxfi0oolPADG5btEDi, node 9:3) — ổn định 4/4 với pose v4 + weapon v2 + scene v2 (v8–v11: đồng bộ hoàn toàn 1 hướng lao chém 3/4 sang phải/dưới-phải, chân bên phải ảnh nâng gập gối, gió & tàn lửa bokeh đa lớp bay ngược đà lao, trang phục v11 chuẩn sạch + 2 vòng đùi + sandal đế bệt, không cánh, không hào quang). Prompt kiểm chứng: tests/expected/angel-aerial-sword-nowings.txt.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-full",
+    "camera/full-body-airborne-angel-9x16",
+    "stories/angel-aerial-sword-nowings",
+    "characters/queen-of-heaven/hair-side-braids",
+    "characters/queen-of-heaven/identity",
+    "poses/angel-aerial-two-hand-sword-behind-head",
+    "weapons/sword-two-hand-behind-back",
+    "outfits/white-silk-gold-harness-airborne",
+    "scenes/hell-hall-full-aerial-embers-windy",
+    "rules/anatomy-angel-full-nowings-nohalo-sandals",
+    "palettes/hell-vs-white-gold-nowings"
+  ]
+}
