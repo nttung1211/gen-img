@@ -1,0 +1,24 @@
+{
+  "id": "jailer-hell-dungeon-approach",
+  "title": "Quỷ cai ngục da xác chết có vết thương thối rữa, đầu trọc mặt quỷ hàm rộng mắt sâu đen, cao gầy bụng hơi phệ, chỉ mặc khố, đeo xích sắt gỉ lỏng, tay phải cầm roi da đen kéo lê trên sàn ướt tiến về phía camera trong ngục tối Địa ngục (9:16)",
+  "status": "Đã chốt v3 (outputs/jailer-hell-dungeon-approach_v3.png, Figma node 25:3); đồng bộ bối cảnh ngục tối với angel-hell-dungeon-chained-unconscious_v17.png; Figma file z67eF1LvOUO9qdbDUasigh.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-full",
+    "camera/full-body-low-angle-approaching-9x16",
+    "stories/jailer-hell-dungeon-approach",
+    "characters/hell-jailer/identity",
+    "effects/wounds-decayed-corpse-skin",
+    "outfits/jailer-ragged-loincloth",
+    "poses/jailer-walking-whip-trailing",
+    "scenes/hell-dungeon-dark-chambers-jailer",
+    "rules/anatomy-jailer-demon-tall-gaunt",
+    "palettes/hell-dungeon-corpse-iron"
+  ]
+}
