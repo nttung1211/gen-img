@@ -1,0 +1,25 @@
+{
+  "id": "angel-hell-dungeon-chained-unconscious-hips-up",
+  "title": "Queen of Heaven bị xích chập 2 cổ tay treo trong ngục tối Địa ngục — bản ngất trung cận từ hông trở lên (9:16, 85mm), base v53",
+  "status": "Đã chốt v2 (outputs/angel-hell-dungeon-chained-unconscious-hips-up_v2.png, Figma node 22:2), giữ thêm v4 (node 23:3); bản quay gần từ hông trở lên của angel-hell-dungeon-chained-unconscious v17, base v53; Figma file z67eF1LvOUO9qdbDUasigh.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-medium",
+    "camera/medium-hips-up-suspended-unconscious-3q-9x16",
+    "stories/angel-hell-dungeon-chained-unconscious-hips-up",
+    "characters/queen-of-heaven/hair-side-braids",
+    "characters/queen-of-heaven/identity-unconscious",
+    "poses/angel-chained-suspended-unconscious-hips-up-3q",
+    "outfits/white-silk-gold-harness-dungeon-chained-hips-up",
+    "effects/wounds-blood-sweat-captive-hips-up",
+    "scenes/hell-dungeon-dark-chambers-hips-up",
+    "rules/anatomy-angel-hips-up-nowings-nohalo",
+    "palettes/hell-vs-white-gold-nowings"
+  ]
+}
