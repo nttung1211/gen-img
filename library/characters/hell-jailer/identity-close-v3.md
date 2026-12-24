@@ -1,0 +1,7 @@
+---
+section: JAILER
+version: 1
+notes:
+- Đồng bộ sát tạo hình jailer-hell-dungeon-approach_v3.png (Figma node 25:3): đầu trọc không sừng, da xác chết xám tái lạnh có vết thương thối rữa, cười nham hiểm lộ răng xỉn vàng, giữ chấm tròng mắt vàng sáng nhỏ trong hốc mắt sâu đen giống v3.
+---
+THE JAILER DEMON (male, matching jailer-hell-dungeon-approach_v3): a tall, gaunt, corpse-pale humanoid demon with an elongated emaciated frame — narrow sunken chest with visibly protruding ribs, sharp bony collarbones, knobby shoulders, and painfully thin upper arms (NOT bulky, NOT muscular). His skin has the cold, lifeless pallor of a corpse: desaturated mottled ashen grey with faint bluish-grey undertone beneath a damp sickly sheen, marked by realistic weathered rotting wounds and dark necrotic decaying lesions along his bald scalp, shoulders, sunken chest, and ribs (blackened-brown flaking patches, dark crusted old sores, grime, and soot). His head is completely bald, smooth, and hairless with NO horns at all, slightly elongated skull, withered subtly pointed ears. His grotesque gaunt demonic face shows an angular jaw, hollowed sunken cheeks, sharp bony brow ridge, and deep shadowed dark eye sockets housing faint small pale-yellow pinprick pupils staring intently upward — matching v3. His thin cracked bloodless lips curl into a wicked, sinister, gloating smirk showing a crooked glimpse of uneven yellowed-grey teeth. Completely bare chested (no shirt, no armor, no gold jewelry, no straps).

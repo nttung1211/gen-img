@@ -1,0 +1,28 @@
+{
+  "id": "jailer-angel-close-confront",
+  "title": "Quỷ cai ngục tiến sát mặt Angel đang bị xích treo trong ngục tối (cách 10 cm, đỉnh đầu cai ngục ngang tầm cổ Angel, nhìn thẳng vào mắt nhau, Angel hé mở mắt trắng lạnh mờ, cai ngục cười nham hiểm, khung 3:4 từ bụng Angel lên trên cổ tay)",
+  "status": "Đã chốt v1 (outputs/jailer-angel-close-confront_v1.png, Figma node 27:2), giữ thêm v5 (outputs/jailer-angel-close-confront_v5.png, node 33:3); ghép từ base Angel hips-up v4/v2 (trang phục mới nhất white-silk-gold-harness-dungeon-chained-hips-up v1) + Jailer v3 (jailer-hell-dungeon-approach_v3.png); Figma file z67eF1LvOUO9qdbDUasigh.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1536x2048",
+    "aspect": "3:4"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-medium",
+    "camera/medium-abdomen-to-wrists-two-shot-3x4",
+    "compositions/angel-left-jailer-right-close-10cm",
+    "stories/jailer-angel-close-confront",
+    "characters/queen-of-heaven/hair-side-braids",
+    "characters/queen-of-heaven/identity-weakened",
+    "poses/angel-chained-half-open-eyes-profile-right",
+    "outfits/white-silk-gold-harness-dungeon-chained-abdomen-up",
+    "effects/wounds-blood-sweat-captive-hips-up",
+    "characters/hell-jailer/identity-close-v3",
+    "poses/jailer-leaning-close-upward-gaze-left",
+    "scenes/hell-dungeon-dark-chambers-two-shot",
+    "rules/anatomy-angel-jailer-close-3x4",
+    "palettes/hell-dungeon-angel-vs-jailer"
+  ]
+}
