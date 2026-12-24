@@ -1,0 +1,26 @@
+{
+  "id": "angel-aerial-sword-thighs-nowings",
+  "title": "Queen of Heaven từ đùi trở lên 9:16 bay lơ lửng giữa sảnh Địa ngục, hai tay cầm kiếm sau đầu (không cần thấy hết kiếm), trang phục chuẩn v11 + hips-thighs, không cánh, không hào quang",
+  "status": "Bản thử nghiệm từ đùi trở lên (chưa chốt; mẫu đẹp nhất: v2 node 5:3 trên file 0wOTlxfi0oolPADG5btEDi).",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-medium",
+    "camera/medium-thighs-up-aerial-sword-angel-9x16",
+    "stories/angel-aerial-sword-nowings",
+    "characters/queen-of-heaven/hair-side-braids",
+    "characters/queen-of-heaven/identity",
+    "poses/angel-aerial-two-hand-sword-behind-head-thighs",
+    "weapons/sword-two-hand-behind-back-cropped",
+    "outfits/white-silk-gold-harness-top",
+    "outfits/white-silk-gold-harness-hips-thighs",
+    "scenes/hell-hall-portrait-bg-angel",
+    "rules/anatomy-angel-thighs-aerial-sword-nowings-nohalo",
+    "palettes/hell-vs-white-gold-nowings"
+  ]
+}
