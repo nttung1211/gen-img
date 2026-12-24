@@ -64,6 +64,19 @@ npm run gallery                 # xem ảnh và prompt tại http://localhost:33
 Có thể gọi thẳng: `node scripts/build.ts ...`, `node scripts/test.ts`.
 Muốn kiểm tra kiểu: `npm i -D typescript @types/node` rồi `npx tsc` (đã có `tsconfig.json`).
 
+## Chiều cao chuẩn của nhân vật
+
+Mốc chiều cao tuyệt đối (tính chân trần, không cộng hào quang/cánh):
+
+| Nhân vật | Chiều cao chuẩn | Tỷ lệ tham chiếu | Tương quan khi đứng cạnh Queen of Heaven (`174 cm`) |
+| :--- | :--- | :--- | :--- |
+| **Queen of Heaven (Angel)** | **174 cm** | ~7.5 đầu (đầu ~23.2 cm) | Chuẩn gốc (`0 cm`) |
+| **Lilith** | **188 cm** (đỉnh đầu trần) | ~8 đầu (đầu ~23.5 cm); tính cả vương miện sừng (~20–24 cm) khoảng **208–212 cm** | Cao hơn **+14 cm** — đỉnh đầu Angel ngang khoảng **cằm/hàm** Lilith |
+| **Quỷ cai ngục (Hell Jailer)** | **210 cm** (đứng thẳng) | ~8–8.8 đầu (gầy khẳng khiu; hơi gù lưng khi bước đi trông khoảng **202–205 cm**) | Cao hơn **+36 cm** — đỉnh đầu Angel ngang khoảng **giữa ngực / dưới xương quai xanh** (khi gù lưng ngang xương quai xanh/vai) |
+| **Satan** | **320 cm** (đứng thẳng) | Khổng lồ; khi **quỳ** vẫn cao khoảng **200–215 cm** | Cao gấp **~1.84×** — đỉnh đầu Angel ngang khoảng **bụng dưới / thắt lưng trên** |
+
+Khi dựng cảnh có 2+ nhân vật chung khung, luôn quy đổi bảng này thành mốc so sánh thị giác trực tiếp trong prompt (mô hình tạo ảnh bám vị trí tương đối tốt hơn số cm đơn lẻ).
+
 ## Kinh nghiệm viết prompt (rút ra từ các lần tạo ảnh)
 
 - **Bên trái/phải:** luôn ghi cả bên của nhân vật lẫn bên của tấm hình, ví dụ "her RIGHT leg… her right hip is on the LEFT side of the image". Nhân vật nhìn vào máy thì bên phải của nhân vật là bên trái của ảnh.
