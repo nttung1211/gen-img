@@ -1,0 +1,25 @@
+{
+  "id": "angel-hell-dungeon-chained",
+  "title": "Queen of Heaven bị xích chập 2 cổ tay treo lơ lửng toàn thân trong ngục tối Địa ngục, góc 3/4, 9:16, không cánh, không hào quang, bỏ bao cổ tay & giày, có vết thương/máu/mồ hôi, base v53",
+  "status": "Biến thể còn tỉnh — giữ ảnh v2 (outputs/angel-hell-dungeon-chained_v2.png, Figma node 8:2); base v53: outputs/angel-portrait-nowings_v53.png; Figma file z67eF1LvOUO9qdbDUasigh.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-full",
+    "camera/full-body-suspended-3q-9x16",
+    "stories/angel-hell-dungeon-chained-nowings-nohalo",
+    "characters/queen-of-heaven/hair-side-braids",
+    "characters/queen-of-heaven/identity-weakened",
+    "poses/angel-chained-suspended-3q",
+    "outfits/white-silk-gold-harness-dungeon-chained",
+    "effects/wounds-blood-sweat-captive",
+    "scenes/hell-dungeon-dark-chambers",
+    "rules/anatomy-angel-full-nowings-nohalo",
+    "palettes/hell-vs-white-gold-nowings"
+  ]
+}
