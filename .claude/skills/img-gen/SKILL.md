@@ -8,6 +8,7 @@ description: Build, generate and iterate on images using the img-gen block libra
 **Treat approved blocks as immutable by default. Every change must be traceable to an explicit user request.**
 
 - **Confirm the base once per new scene.** Propose the latest relevant approved version and wait for the user's confirmation before drafting the prompt. If the user already named the base, use it.
+- **Use a git worktree for every new scene.** Create and work inside a dedicated git worktree (e.g., `.claude/worktrees/<scene-id>`) whenever starting a new scene.
 - **Preserve the confirmed base.** Keep unrelated blocks verbatim in the final prompt, including when using `extra`. Ask before changing anything outside the request to resolve a conflict.
 
 1. **Start from the library, not from scratch.** Run `npm run list` (or `npm run list -- <keyword>`) and read the `notes` of every block you plan to use. Notes record past failures (conflicts, what the model ignores at wide shots, wording that caused stiff outfits, etc.).
