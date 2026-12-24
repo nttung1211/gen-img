@@ -1,0 +1,24 @@
+{
+  "id": "angel-torso-detail-back-3q-nowings",
+  "title": "Queen of Heaven 3:4 đặc tả chi tiết trang phục & da từ hông lên cổ nhìn từ PHÍA SAU (không thấy đầu/mặt), đứng tĩnh góc nghiêng 3/4 nhẹ, trang phục sau chuẩn back-top v5 + back-hips v6, nền sảnh Địa ngục tĩnh mờ sâu, không cánh",
+  "status": "ĐÃ CHỐT: outputs/angel-torso-detail-back-3q-nowings_v2.png (Figma file 0wOTlxfi0oolPADG5btEDi, node 13:3) — 3:4 đặc tả chi tiết từ giữa gáy trần xuống ngay dưới hông nhìn từ phía sau (xoay 3/4 nhẹ, ổn định 2/2 qua bộ lọc), đối ứng trực tiếp mặt trước angel-torso-detail-3q-nowings_v6.png, giữ nguyên văn trang phục back-top v5 + back-hips v6 kết hợp skin micro-texture, mồ hôi nhẹ & sẹo chiến trận cũ trắng bạc. Prompt kiểm chứng: tests/expected/angel-torso-detail-back-3q-nowings.txt.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1536x2048",
+    "aspect": "3:4"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-detail",
+    "camera/detail-hips-to-neck-angel-back-3x4",
+    "stories/angel-torso-detail-nowings",
+    "characters/queen-of-heaven/identity-torso-back",
+    "poses/angel-torso-detail-back-3q",
+    "outfits/white-silk-gold-harness-back-top",
+    "outfits/white-silk-gold-harness-back-hips",
+    "scenes/hell-hall-torso-detail-bg-angel-back",
+    "rules/anatomy-angel-torso-detail-back-nowings",
+    "palettes/hell-vs-white-gold-nowings"
+  ]
+}
