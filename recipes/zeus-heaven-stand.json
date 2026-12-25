@@ -1,0 +1,23 @@
+{
+  "id": "zeus-heaven-stand",
+  "title": "Zeus (240 cm, ~48 tuổi, tóc bạc dài xõa vai, râu trắng dài rậm, vòng nguyệt quế vàng, mắt trắng ánh xanh điện, không hào quang không cánh) bán thân trần, áo choàng trắng vắt vai trái, váy quấn trắng dài viền vàng, chân trần, tia sét mảnh lờ mờ quanh bàn tay, đứng thẳng 3/4 trên sảnh cột đá cẩm thạch Thiên đàng trên biển mây (9:16)",
+  "status": "Đã chốt v13 (outputs/zeus-heaven-stand_v13.png, Figma node 48:3); base Zeus đứng trên Thiên đàng; Figma file z67eF1LvOUO9qdbDUasigh.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "1152x2048",
+    "aspect": "9:16"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-epic-heaven-full",
+    "camera/full-body-low-3q-heaven-9x16",
+    "stories/zeus-heaven-stand",
+    "characters/zeus/identity",
+    "poses/zeus-standing-3q-subtle-lightning",
+    "outfits/zeus-barechest-white-himation",
+    "scenes/heaven-olympus-marble-terrace",
+    "rules/anatomy-zeus-barefoot-nowings-nohalo",
+    "palettes/heaven-white-gold-storm-blue"
+  ]
+}
