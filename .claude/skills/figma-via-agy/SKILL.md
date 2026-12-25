@@ -7,7 +7,15 @@ description: Use when the user asks to generate images through Antigravity, agy 
 
 You do all the thinking: read the request, edit blocks and recipes, build the prompt, check the image. Antigravity (`agy`) only passes the finished prompt to Figma. This replaces **only the generate step** of the `img-gen` skill; follow `img-gen` for everything else.
 
-**Cannot leave your sandbox (for example the Gemini app)?** Use the `generate_image` tool of the project's MCP server (`server/mcp.ts`) instead of the command below. It runs the same script outside the sandbox and returns the same JSON.
+## Cannot leave your sandbox (for example the Gemini app)
+
+Use the project's MCP server (`server/mcp.ts`, started by the user with `npm run mcp`) instead of the command below. It runs the same script outside the sandbox.
+
+1. Call `generate_image`. It returns a `jobId` at once, not the image.
+2. Call `get_image_result` with that `jobId`. Each call waits up to 20 seconds.
+3. While `status` is `in_progress`, call `get_image_result` again. Stop at any other status: `done`, `failed` or `not_found`.
+
+Never call `generate_image` again for an image that is still `in_progress`: it costs credits. The fields of `done` and `failed` are the ones described below.
 
 ## Generate one image
 
