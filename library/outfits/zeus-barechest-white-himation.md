@@ -1,0 +1,9 @@
+---
+section: OUTFIT
+version: 1
+notes:
+- Bán thân trần (lộ ngực, vai phải và cơ bụng) + váy quấn/khố dài trắng viền vàng + áo choàng trắng vắt qua MỘT bên vai (vai TRÁI, nằm bên PHẢI ảnh).
+- Đồng bộ ngôn ngữ chất liệu lụa/vải trắng mờ & vàng chạm lá nguyệt quế với Queen of Heaven.
+- Chân trần hoàn toàn, không sandal, không bao cổ tay hay vòng giáp.
+---
+OUTFIT (bare upper torso paired with one consistent matte white silk-linen fabric and SOLID POLISHED GOLD laurel-engraved hardware): his chest, abdomen, right shoulder, and both arms are bare. A single voluminous mantle cloak (himation) of fine matte pure white draped silk-linen sits draped cleanly across ONLY his LEFT shoulder (on the RIGHT side of the image), folding naturally down across his left collarbone and left upper arm, then sweeping heavily behind his back and left side down past his calves with its lower edge stirred gently by the high-altitude wind — leaving his RIGHT shoulder, RIGHT chest, and entire torso center cleanly uncovered. Around his waist and high hips sits a sturdy 5 cm solid polished GOLD belt engraved with a crisp ancient Greek laurel-leaf pattern and neat raised rims, fastened at center front with a smooth round embossed gold sunburst medallion clasp (clean circular rim, radiating geometric rays, no face). Falling directly from beneath the gold belt is an ankle-length, richly pleated matte pure white draped wrap skirt (classical Greek lower chiton/wrap) with a single slanted overlapping front drape folded neatly down his right thigh, bordered along its bottom hem and slanted overlap edge by a crisp 2.5 cm woven gold Greek key and laurel band. NO armor, NO chest straps, NO wrist bracers, NO bracelets, NO rings. Completely BAREFOOT: bare smooth hairless calves, ankles, and both bare feet resting directly on the marble floor — NO sandals, NO shoes, NO straps.
