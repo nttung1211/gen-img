@@ -1,0 +1,25 @@
+{
+  "id": "satan-portrait-fullbody",
+  "title": "Satan bản dựng lại — chân dung đứng toàn thân 16:9, mặt quỷ không râu, sừng cừu, cánh dơi rách hơi xòe, dáng cao ráo gân guốc (320 cm), trần ngực giáp vai/tay/váy sắt đen nguyên vẹn, chân guốc, đuôi trơn có chóp mũi tên, tay không",
+  "status": "ĐÃ CHỐT: outputs/satan-portrait-fullbody_v5.png (1536x864, 16:9, qua agy). Prompt kiểm chứng: tests/expected/satan-portrait-fullbody.txt.",
+  "settings": {
+    "tool": "Figma generate_image",
+    "model": "gpt-image-2.5-sunburst",
+    "requested_size": "2048x1152",
+    "aspect": "16:9"
+  },
+  "vars": {},
+  "blocks": [
+    "style/photoreal-dark-horror-full",
+    "camera/full-body-portrait-satan-16x9",
+    "stories/satan-portrait-fullbody",
+    "poses/satan-standing-portrait-3q",
+    "characters/satan/body-v2",
+    "characters/satan/head-demon",
+    "characters/satan/wings-bat",
+    "outfits/satan-warlord-armor",
+    "scenes/hell-hall-fullbody-satan",
+    "rules/anatomy-satan-portrait",
+    "palettes/hell-satan-lava-iron"
+  ]
+}
