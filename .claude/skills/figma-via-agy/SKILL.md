@@ -7,6 +7,8 @@ description: Use when the user asks to generate images through Antigravity, agy 
 
 You do all the thinking: read the request, edit blocks and recipes, build the prompt, check the image. Antigravity (`agy`) only passes the finished prompt to Figma. This replaces **only the generate step** of the `img-gen` skill; follow `img-gen` for everything else.
 
+**Cannot leave your sandbox (for example the Gemini app)?** Use the `generate_image` tool of the project's MCP server (`server/mcp.ts`) instead of the command below. It runs the same script outside the sandbox and returns the same JSON.
+
 ## Generate one image
 
 Run from the root of the repo or worktree you are working in, after `npm run build`:
@@ -26,22 +28,27 @@ node .claude/skills/figma-via-agy/generate.ts prompts/<id>.txt outputs/<id>_v1 -
 | `--agy-model` | `gemini-helium-medium` |
 | `--from <conversationId>` | Fetch the result of an earlier run again, without calling `agy` or spending credits |
 
-## After a successful run
+## After a successful run (`"ok": true`)
 
-The script saves `<output>.png` and `<output>.txt` (the prompt Figma actually received) and prints a JSON summary.
+The script saves `<output>.png` and `<output>.txt` (the prompt Figma actually received) and prints a JSON result.
 
 1. Read `promptChanges`. `agy` retypes the prompt, so a word can slip. If the list is not empty, keep the image and tell the user exactly which words changed.
 2. Look at the image and check it as `img-gen` describes.
 3. When logging to `log/generations.jsonl`, use `"tool":"Figma generate_image"`, the printed `figma` file and node, and write "qua agy" in `notes`.
 
-## When the script fails
+## When it fails (`"ok": false`)
 
-Stop and tell the user the error. Run again only after the cause is fixed and the user agrees. Do not call Figma `generate_image` directly instead: the user chose this skill to avoid that path.
-
-| Error | What to do |
+| Field | Meaning |
 |---|---|
-| `Unauthorized` / needs sign in | The user must sign in to Figma inside Antigravity: open `agy`, then the Figma MCP server's sign-in |
-| `Figma could not access the requested file` | The account signed in to `agy` cannot open that file. Ask the user for a file it can open and pass `--file` |
-| `Operation not permitted` | It ran inside the sandbox. Run it outside |
-| Image exists but the download failed | Run the same command with `--from <conversationId>` |
-| Permission request denied in `agy` | Tell the user. Never add `--dangerously-skip-permissions` yourself |
+| `error` | What the script saw |
+| `figmaError` | The raw error, copied from `agy`'s history |
+| `agentNote` | Free note from `agy`, sometimes with a suggestion. If it disagrees with `figmaError`, trust `figmaError` |
+| `generateImageCalls` | How many times Figma was called. `agy` already retries up to 3 calls in total when a retry could help |
+| `conversationId` | The run, for `--from` |
+
+Decide the next step from these fields and tell the user what happened. Do not call Figma `generate_image` directly instead: the user chose this skill to avoid that path.
+
+- **Figma not signed in:** the user opens `agy`, types `/plugin` and signs in to Figma.
+- **`Operation not permitted`:** it ran inside the sandbox. Run it outside.
+- **Image created but the download failed:** run the same command with `--from <conversationId>`. This costs nothing.
+- **Permission request denied in `agy`:** tell the user. Never add `--dangerously-skip-permissions` yourself.

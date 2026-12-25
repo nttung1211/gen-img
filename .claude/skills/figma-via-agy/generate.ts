@@ -6,7 +6,8 @@
  *   node .claude/skills/figma-via-agy/generate.ts prompts/<id>.txt outputs/<id>_v1 --from <conversationId>
  *
  * --from lấy lại kết quả của một lần chạy cũ (không gọi agy, không tốn credits).
- * Ghi <output>.png và <output>.txt (đúng prompt đã gửi sang Figma), in JSON tóm tắt ra stdout.
+ * Ghi <output>.png và <output>.txt (đúng prompt đã gửi sang Figma).
+ * Luôn in một JSON ra stdout: ok = true (exit 0) hoặc ok = false (exit 1).
  */
 import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -26,8 +27,8 @@ const { values: opt, positionals } = parseArgs({
   },
 });
 
-function fail(message: string): never {
-  console.error(`LỖI: ${message}`);
+function fail(error: string, details: Record<string, unknown> = {}): never {
+  console.log(JSON.stringify({ ok: false, error, ...details }, null, 2));
   process.exit(1);
 }
 
@@ -46,20 +47,20 @@ for (const ext of [".png", ".txt"]) if (existsSync(outBase + ext)) fail(`${outBa
 
 const original = readFileSync(promptFile, "utf8").trim();
 
-function runAgy(): { id: string; response: string } {
+function runAgy(): { id: string; agentNote: string } {
   const task = `Task: generate exactly ONE image with the Figma MCP tool \`generate_image\` (from the installed figma plugin).
 
 1. Read the file ${promptFile}. Its full content is the image prompt.
-2. Call the Figma MCP tool \`generate_image\` exactly once with:
+2. Call the Figma MCP tool \`generate_image\` with:
    - prompt: the full content of that file, VERBATIM. Do not shorten, summarise, translate, reorder or improve it.
    - fileKey: ${opt.file}
    - model: ${opt.model}
    - width: ${size![1]}
    - height: ${size![2]}
    - do NOT pass nodeId (a new frame must be created, nothing replaced).
-3. Do not use any other image generator. If the Figma tool is unavailable, not signed in, or returns an error, stop and report the exact error. Do not retry and do not fall back to another tool.
+3. As soon as one call returns an image, stop calling: only ONE image is wanted and every image costs credits. If a call returns an error, you may retry with the same arguments, at most 3 calls in total. Do not retry an error that another attempt cannot fix (for example not signed in, or no access to the file). Do not use any other image generator.
 4. Do not create, edit or delete any file in the project, and do not run git commands.
-5. Finish by reporting: the tool name you called, the returned nodeId, model, width, height and the full image URL.`;
+5. Finish with a short plain-text note for the agent that asked for this image. The nodeId, size, URL and raw error are collected automatically, so do not list them. Write only what else is worth knowing: words you mistyped in the prompt, retries you made, and, if it failed, what you know about the error and a suggestion if you have one.`;
   const run = spawnSync(
     "agy",
     ["-p", task, "--model", opt["agy-model"], "--output-format", "stream-json", "--print-timeout", "8m"],
@@ -67,37 +68,56 @@ function runAgy(): { id: string; response: string } {
   );
   if (run.error) fail(`không chạy được agy: ${run.error.message}`);
   let id = "";
-  let response = "";
+  let agentNote = "";
   for (const line of run.stdout.split("\n")) {
     try {
       const event = JSON.parse(line);
       id = event.result?.conversation_id ?? event.step_update?.conversation_id ?? id;
-      response = event.result?.response ?? response;
+      agentNote = event.result?.response ?? agentNote;
     } catch {
       // dòng không phải JSON: bỏ qua
     }
   }
-  if (!id) fail(`agy không bắt đầu được phiên (exit ${run.status}).\n${run.stderr || run.stdout}`);
-  return { id, response };
+  if (!id) fail(`agy không bắt đầu được phiên (exit ${run.status}).`, { agyOutput: run.stderr || run.stdout, generateImageCalls: 0 });
+  return { id, agentNote };
+}
+
+/** Mã loại bước "chạy tool" trong lịch sử của agy. */
+const TOOL_STEP = 132;
+
+/** error_details là protobuf: lấy trường chuỗi đầu tiên (nguyên văn lỗi). */
+function readErrorText(bytes: Uint8Array): string {
+  let i = 1; // bỏ byte nhãn của trường
+  let length = 0;
+  for (let shift = 0; i < bytes.length; shift += 7) {
+    const byte = bytes[i++];
+    length |= (byte & 0x7f) << shift;
+    if (byte < 0x80) break;
+  }
+  return Buffer.from(bytes.subarray(i, i + length)).toString("utf8").trim();
 }
 
 /** Đọc lịch sử của agy: đây là nội dung đã thực sự gửi và nhận, không phải lời agy kể lại. */
 function readHistory(id: string) {
   const dbPath = join(homedir(), ".gemini/antigravity-cli/conversations", `${id}.db`);
-  if (!existsSync(dbPath)) fail(`không thấy lịch sử agy ${dbPath}`);
+  if (!existsSync(dbPath)) fail(`không thấy lịch sử agy ${dbPath}`, { conversationId: id });
   const db = new DatabaseSync(dbPath, { readOnly: true });
-  const steps = db.prepare("select step_payload from steps order by idx").all();
+  const steps = db.prepare("select step_type, step_payload, error_details from steps order by idx").all();
   db.close();
-  let sentPrompt = "";
-  const images = new Map<string, { url: string; width: number; height: number }>();
-  for (const { step_payload } of steps) {
-    if (!(step_payload instanceof Uint8Array)) continue;
+  let generateImageCalls = 0;
+  let lastError = "";
+  const images: { node: string; url: string; width: number; height: number; sentPrompt: string }[] = [];
+  for (const { step_type, step_payload, error_details } of steps) {
+    if (step_type !== TOOL_STEP || !(step_payload instanceof Uint8Array)) continue;
+    if (error_details instanceof Uint8Array && error_details.length) lastError = readErrorText(error_details);
     const text = Buffer.from(step_payload).toString("utf8");
     const prompt = /"prompt"\s*:\s*("(?:[^"\\]|\\.)*")/.exec(text);
-    if (prompt) sentPrompt = JSON.parse(prompt[1]);
-    for (const m of text.matchAll(/"nodeId":"(\d+:\d+)","model":"[^"]*","image":(\{[^{}]*\})/g)) images.set(m[1], JSON.parse(m[2]));
+    if (!prompt || !text.includes("generate_image")) continue;
+    generateImageCalls++;
+    const result = /"nodeId":"(\d+:\d+)","model":"[^"]*","image":(\{[^{}]*\})/.exec(text);
+    if (result) images.push({ node: result[1], ...JSON.parse(result[2]), sentPrompt: JSON.parse(prompt[1]) });
   }
-  return { sentPrompt, images };
+  return { generateImageCalls, lastError, images };
 }
 
 /** So từng từ (LCS), trả về các đoạn khác nhau kèm vài từ xung quanh. */
@@ -126,30 +146,33 @@ function wordDiff(before: string, after: string): string[] {
   return changes;
 }
 
-const { id, response } = opt.from ? { id: opt.from, response: "" } : runAgy();
-const { sentPrompt, images } = readHistory(id);
-if (images.size === 0) {
-  const called = sentPrompt ? "agy ĐÃ gọi generate_image nhưng không nhận được ảnh" : "agy CHƯA gọi được generate_image";
-  fail(`${called} (phiên ${id}). Không tự chạy lại, hãy báo người dùng.\n--- agy trả lời:\n${response}`);
-}
+const { id, agentNote } = opt.from ? { id: opt.from, agentNote: undefined } : runAgy();
+const { generateImageCalls, lastError, images } = readHistory(id);
+const run = { agentNote, generateImageCalls, conversationId: id };
+if (images.length === 0) fail("Không có ảnh nào được tạo.", { figmaError: lastError || null, ...run });
 
-const [nodeId, image] = [...images][0];
-const download = await fetch(image.url).catch((e: Error) => fail(`không tải được ảnh: ${e.message}. Ảnh vẫn còn, chạy lại với --from ${id}`));
-if (!download.ok) fail(`không tải được ảnh (HTTP ${download.status}). Ảnh vẫn còn trên Figma, chạy lại với --from ${id}`);
+const image = images[0];
+const figma = { file: opt.file, node: image.node };
+const notSaved = (reason: string) =>
+  fail(`Ảnh đã tạo trên Figma nhưng tải về lỗi (${reason}). Lấy lại bằng --from ${id}, không tốn credits.`, { figma, imageUrl: image.url, ...run });
+const download = await fetch(image.url).catch((e: Error) => notSaved(e.message));
+if (!download.ok) notSaved(`HTTP ${download.status}`);
 mkdirSync(dirname(outBase), { recursive: true });
-writeFileSync(`${outBase}.png`, Buffer.from(await download.arrayBuffer()));
-writeFileSync(`${outBase}.txt`, sentPrompt);
+// "wx": chỉ tạo file mới, không ghi đè và không ghi xuyên qua symlink.
+writeFileSync(`${outBase}.png`, Buffer.from(await download.arrayBuffer()), { flag: "wx" });
+writeFileSync(`${outBase}.txt`, image.sentPrompt, { flag: "wx" });
 
 console.log(
   JSON.stringify(
     {
+      ok: true,
       image: `${outBase}.png`,
       promptSent: `${outBase}.txt`,
-      figma: { file: opt.file, node: nodeId },
+      figma,
       size: `${image.width}x${image.height}`,
-      conversationId: id,
-      promptChanges: wordDiff(original, sentPrompt.trim()),
-      ...(images.size > 1 && { warning: `agy đã tạo ${images.size} ảnh: ${[...images.keys()].join(", ")}` }),
+      promptChanges: wordDiff(original, image.sentPrompt.trim()),
+      ...(images.length > 1 && { extraImages: images.slice(1).map((i) => i.node) }),
+      ...run,
     },
     null,
     2,
