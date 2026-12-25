@@ -159,8 +159,12 @@ if (http) {
   const validOrigin = localhostOriginValidation();
   createHttpServer((req, res) => {
     if (!validHost(req, res) || !validOrigin(req, res)) return;
-    if (new URL(req.url ?? "/", "http://localhost").pathname !== "/mcp") return void res.writeHead(404).end();
-    void handle(req, res);
+    if (req.url?.split("?", 1)[0] !== "/mcp") return void res.writeHead(404).end();
+    handle(req, res).catch((error: unknown) => {
+      console.error("Lỗi khi xử lý yêu cầu:", error);
+      if (!res.headersSent) res.writeHead(500);
+      res.end();
+    });
   }).listen(Number(http), "127.0.0.1", () => console.error(`MCP img-gen: http://localhost:${http}/mcp\nDự án: ${ROOT}\nNhấn Ctrl+C để tắt.`));
 } else {
   void serveStdio(createServer);

@@ -101,7 +101,29 @@ Khi dựng cảnh có 2+ nhân vật chung khung, luôn quy đổi bảng này t
 
 - **Claude (claude.ai, Claude Desktop):** nói "dùng thư viện img-gen, công thức X, đổi khối Y". Claude đọc khối, ráp prompt, tạo ảnh qua Figma, kiểm tra và ghi nhật ký.
 - **Claude Code:** mở thư mục này; skill `.claude/skills/img-gen` hướng dẫn quy trình.
+- **Tạo ảnh qua Antigravity (`agy`) thay vì gọi thẳng Figma:** nói thêm "dùng skill figma-via-agy". Cần cài `agy` và đăng nhập Figma trong đó (`/plugin`).
+- **Gemini app trên Mac:** dùng MCP server của dự án, xem mục dưới.
 - **Gemini (Nano Banana) / Google Flow:** chạy `npm run build -- recipes/<tên>.json`, dán nội dung `prompts/<tên>.txt` (hoặc file `.txt` cạnh ảnh trong `outputs/` nếu muốn đúng prompt của một ảnh cũ). Gemini còn nhận bản `.json`. Muốn giữ khuôn mặt nhân vật đồng nhất, đính kèm ảnh mẫu của cảnh (ghi ở `status` của recipe, nằm trong `outputs/`).
+
+### MCP server cho Gemini app
+
+Lệnh của Gemini app chạy trong sandbox nên không gọi được `agy`. MCP server chạy bên ngoài và tạo ảnh giúp, qua skill `figma-via-agy`.
+
+1. **Bật server** (để cửa sổ Terminal mở, bật lại sau mỗi lần khởi động máy):
+   ```
+   npm install     # lần đầu
+   npm run mcp     # http://localhost:3334/mcp
+   ```
+2. **Thêm vào Gemini app (một lần):** Customize → Connectors → + Custom → tab **Local MCP**, ô Command điền `http://localhost:3334/mcp`, không cần tick "Allow full file access". Nếu danh sách không hiện server mới, thoát hẳn app (Cmd + Q) rồi mở lại.
+3. **Dùng:** trong chat mới, gõ `@` rồi chọn server, ví dụ "tạo 1 ảnh 2048x1152 từ `.claude/worktrees/<cảnh>/prompts/<id>.txt`, lưu vào `.claude/worktrees/<cảnh>/outputs/<id>_v1`". Đường dẫn tính từ thư mục gốc của dự án.
+
+Gemini gọi `generate_image` để lấy `jobId`, rồi gọi `get_image_result` đến khi trạng thái khác `in_progress`. Nếu Gemini báo hết giờ hoặc mất kết nối, xem ảnh đã có trong `outputs/` chưa trước khi tạo lại, vì mỗi ảnh đều tốn credits Figma.
+
+| Lỗi | Cách xử lý |
+|---|---|
+| Không kết nối được | Server chưa bật: `npm run mcp` |
+| `EADDRINUSE` khi bật | Server đang chạy rồi |
+| `authentication required` | Gemini đang tự bật server bằng lệnh `node`. Đổi ô Command sang địa chỉ `localhost` |
 
 ## Quy ước
 
